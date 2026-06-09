@@ -1,33 +1,33 @@
 # FCC App Wiki
 
-* [[Home]]
+* 🏠 [[Home]]
 
-## Proyecto
+## 🚗 Proyecto
 
   * [[Descripción General]]
   * [[Alcance]]
   * [[Stakeholders]]
   * [[Equipo de Desarrollo]]
 
-## Requerimientos
+## 📋 Requerimientos
 * [[Requerimientos]]
 
-## Casos de Uso
+## 👥 Casos de Uso
 * [[Casos de Uso]]
 
-## Arquitectura y Diseño
+## 💻 Arquitectura y Diseño
 
   * [[Stack Tecnológico]]
 
-## Scrum y Gestión
+## 🔄📊Scrum y Gestión
 * [[Scrum y Gestión]]
   * [[Product Backlog]]
   * [[Definition of Done]]
   * [[Gestión de Riesgos]]
   * [[Gestión de Comunicaciones]]
 
-## Matriz de Trazabilidad
+## 🔗 Matriz de Trazabilidad
 * [[Matriz de Trazabilidad ]]
 
-## Maquetado
+## 🎨 Maquetado
 * [[Maquetado]]
