@@ -16,7 +16,7 @@
 * [[Casos de Uso]]
 
 ## Arquitectura y Diseño
-* [[Arquitectura y Diseño]]
+
   * [[Stack Tecnológico]]
 
 ## Scrum y Gestión
