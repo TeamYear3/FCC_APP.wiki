@@ -26,7 +26,7 @@
   * [[Gestión de Riesgos]]
   * [[Gestión de Comunicaciones]]
 
-## Trazabilidad
+## Matriz de Trazabilidad
 * [[Trazabilidad]]
 
 ## Maquetado
