@@ -14,25 +14,12 @@ Su objetivo principal es brindar transparencia a los clientes y herramientas de 
 
 ## 📚 Secciones de la Wiki
 
-- [[Workflow]]
-- [[Requerimientos del Software]]
-- [[Modelado y Diseño del Software]]
-- [[Scrum]]
-- [[Métricas y Optimización del Proyecto]]
-- [[Etapa de Maquetado]]
-
----
-
-## 🎯 ¿Qué encontrarás aquí?
-
-- Definición y alcance del proyecto.
-- Objetivos generales y específicos.
-- Requerimientos funcionales y no funcionales.
-- Arquitectura del sistema.
-- Documentación Scrum.
-- Avances iterativos del desarrollo.
-- Evidencias y métricas del proyecto.
-
----
+- [[Proyecto]]
+- [[Requerimientos]]
+- [[Casos de Uso]]
+- [[Arquitectura y Diseño]]
+- [[Scrum y Gestión]]
+- [[Trazabilidad]]
+- [[Maquetado]]
 
 Gracias por visitar la Wiki de FCC App.
