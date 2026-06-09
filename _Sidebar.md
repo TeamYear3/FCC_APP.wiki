@@ -3,7 +3,7 @@
 * [[Home]]
 
 ## Proyecto
-* [[Proyecto]]
+
   * [[Descripción General]]
   * [[Alcance]]
   * [[Stakeholders]]
