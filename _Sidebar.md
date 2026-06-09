@@ -17,9 +17,14 @@
 
 ## Arquitectura y Diseño
 * [[Arquitectura y Diseño]]
+  * [[Stack Tecnológico]]
 
 ## Scrum y Gestión
 * [[Scrum y Gestión]]
+  * [[Product Backlog]]
+  * [[Definition of Done]]
+  * [[Gestión de Riesgos]]
+  * [[Gestión de Comunicaciones]]
 
 ## Trazabilidad
 * [[Trazabilidad]]
