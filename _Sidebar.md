@@ -27,7 +27,7 @@
   * [[Gestión de Comunicaciones]]
 
 ## Matriz de Trazabilidad
-* [[Trazabilidad]]
+* [[Matriz de Trazabilidad de Requerimientos]]
 
 ## Maquetado
 * [[Maquetado]]
