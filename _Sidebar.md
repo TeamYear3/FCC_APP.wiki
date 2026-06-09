@@ -1,28 +1,27 @@
-## FCC App Wiki
+# FCC App Wiki
 
 * [[Home]]
 
-### Proyecto
+## Proyecto
 * [[Proyecto]]
   * [[Descripción General]]
   * [[Alcance]]
   * [[Stakeholders]]
-  * [[Objetivos SMART]]
 
-### Requerimientos
+## Requerimientos
 * [[Requerimientos]]
 
-### Casos de Uso
+## Casos de Uso
 * [[Casos de Uso]]
 
-### Arquitectura y Diseño
+## Arquitectura y Diseño
 * [[Arquitectura y Diseño]]
 
-### Scrum y Gestión
+## Scrum y Gestión
 * [[Scrum y Gestión]]
 
-### Trazabilidad
+## Trazabilidad
 * [[Trazabilidad]]
 
-### Maquetado
+## Maquetado
 * [[Maquetado]]
