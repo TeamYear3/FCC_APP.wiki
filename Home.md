@@ -19,7 +19,7 @@ Su objetivo principal es brindar transparencia a los clientes y herramientas de 
 - [[Casos de Uso]]
 - [[Arquitectura y Diseño]]
 - [[Scrum y Gestión]]
-- [[Trazabilidad]]
+- [[Matriz de Trazabilidad de Requerimientos]]
 - [[Maquetado]]
 
 Gracias por visitar la Wiki de FCC App.
