@@ -7,6 +7,7 @@
   * [[Descripción General]]
   * [[Alcance]]
   * [[Stakeholders]]
+  * [[Equipo de Desarrollo]]
 
 ## Requerimientos
 * [[Requerimientos]]
