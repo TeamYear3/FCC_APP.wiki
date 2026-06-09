@@ -1,6 +1,9 @@
-# 🚗 FCC App Wiki
+<div align="center">
 
-![FCC App](https://via.placeholder.com/500x250?text=FCC+App)
+# FCC App 
+
+
+<img width="285" height="238" alt="fccapp" src="https://github.com/user-attachments/assets/722be377-043e-4597-bd74-5f68512d26ba" />
 
 ## 👋 Bienvenido a la Wiki de FCC App
 
@@ -11,6 +14,7 @@ El sistema centraliza la gestión de clientes, vehículos, órdenes de trabajo, 
 Su objetivo principal es brindar transparencia a los clientes y herramientas de gestión eficientes para los administradores y técnicos del taller.
 
 ---
+</div>
 
 ## 📚 Secciones de la Wiki
 
