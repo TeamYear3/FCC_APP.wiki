@@ -1,4 +1,4 @@
-# 🔗 Trazabilidad
+# Matriz de Trazabilidad de Requerimientos
 
 La matriz de trazabilidad permite verificar la coherencia entre los requerimientos del sistema, las historias de usuario del Product Backlog y los casos de uso definidos para FCC App.
 
