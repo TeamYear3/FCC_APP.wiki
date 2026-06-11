@@ -35,11 +35,3 @@ Las siguientes funcionalidades quedan excluidas del MVP:
 - Integración con WhatsApp Business API.
 - Funcionalidades avanzadas de Business Intelligence.
 
-## Tecnologías principales
-
-- Angular (Frontend)
-- Django + Django REST Framework (Backend)
-- PostgreSQL
-- MongoDB
-- Docker
-- WebSockets (Django Channels)
