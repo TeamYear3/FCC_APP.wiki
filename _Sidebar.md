@@ -19,6 +19,8 @@
 
   * [[Stack Tecnológico]]
   * [[Modelo de Base de Datos]]
+  * [[Modelo de Datos No relacional]]
+
 
 ## 🔄📊Scrum y Gestión
 * [[Scrum y Gestión]]
