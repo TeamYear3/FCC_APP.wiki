@@ -18,7 +18,7 @@
 ## 💻 Arquitectura y Diseño
 
   * [[Stack Tecnológico]]
-  * [[Modelo de Base de Datos]]
+  * [[Modelo de Datos]]
   * [[Modelo de Datos No relacional]]
 
 
