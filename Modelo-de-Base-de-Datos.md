@@ -4,7 +4,8 @@ El modelo de datos representa las entidades principales del sistema FCC App y la
 
 ## Diagrama Entidad-Relación
 
-<img width="791" height="1131" alt="BDD_FCC-App drawio" src="https://github.com/user-attachments/assets/5cf75d2d-102c-4264-b180-4239dedd4a4d" />
+<img width="792" height="1132" alt="BDD_FCC-App drawio" src="https://github.com/user-attachments/assets/4e0e7a70-b17e-4c70-bd57-e63a825f143e" />
+
 
 ## Entidades Principales
 
