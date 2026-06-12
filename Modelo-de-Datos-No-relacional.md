@@ -3,7 +3,7 @@
 El sistema implementa una arquitectura de persistencia híbrida para optimizar el rendimiento y garantizar tanto la consistencia transaccional como la flexibilidad en el manejo de datos no estructurados. A continuación, se detalla la estructura de la capa no relacional.
 
 ### Modelo de Base de Datos No Relacional (MongoDB)
-De acuerdo con los lineamientos de la cátedra, se adopta un enfoque de persistencia híbrida utilizando **MongoDB Atlas**[cite: 94]. Su implementación se justifica para el almacenamiento flexible de información no estructurada, la ingesta de metadatos de archivos multimedia pesados y el registro continuo de trazas de auditoría técnica en tiempo real, garantizando la trazabilidad sin penalizar el rendimiento del motor transaccional primario (PostgreSQL). Con esto se da cumplimiento a las **US-19** y **US-20** del Product Backlog.
+De acuerdo con los lineamientos de la cátedra, se adopta un enfoque de persistencia híbrida utilizando **MongoDB Atlas**. Su implementación se justifica para el almacenamiento flexible de información no estructurada, la ingesta de metadatos de archivos multimedia pesados y el registro continuo de trazas de auditoría técnica en tiempo real, garantizando la trazabilidad sin penalizar el rendimiento del motor transaccional primario (PostgreSQL). Con esto se da cumplimiento a las **US-19** y **US-20** del Product Backlog.
 
 #### A. Colección: `auditoria_estados_ot`
 Esta colección registra el historial y la trazabilidad exacta de las transiciones de estado que sufre una Orden de Trabajo (OT) a lo largo de su ciclo de vida, permitiendo capturar datos dinámicos de los eventos asíncronos.
