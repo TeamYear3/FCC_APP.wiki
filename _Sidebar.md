@@ -18,6 +18,7 @@
 ## 💻 Arquitectura y Diseño
 
   * [[Stack Tecnológico]]
+  * [[Modelo de Datos]]
 
 ## 🔄📊Scrum y Gestión
 * [[Scrum y Gestión]]
