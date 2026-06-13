@@ -18,6 +18,7 @@
 ## 💻 Arquitectura y Diseño
 
   * [[Stack Tecnológico]]
+  * [[Estructuras de Carpetas]]
   * [[Modelo de Datos]]
   * [[Modelo de Datos No relacional]]
 
