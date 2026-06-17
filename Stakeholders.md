@@ -28,7 +28,3 @@ Su identificación permite comprender las necesidades del negocio, definir prior
 - Mejorar la experiencia y transparencia para los clientes.
 
 ---
-
-## Documento Completo
-
-📄 [Ver Documento de Stakeholders](PEGAR_LINK_DRIVE)
