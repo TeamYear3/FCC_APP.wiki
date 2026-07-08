@@ -48,10 +48,17 @@ Su propósito es asegurar consistencia, calidad técnica y cumplimiento de los e
 
 ---
 
-## Sprint 1 
+## 📄 Documento Completo
+
+📄 [Ver Definition of Done Completa](https://docs.google.com/document/d/1NvzoTB8oe3wHfHJv03IEtbP_mNx4PglP8H0I8YvvtPk/edit?tab=t.0)
 
 
-# 📌 Milestone: Sprint 1 — Infraestructura, Autenticación y Legajos Base
+---
+
+# Sprint 1 
+
+
+## 📌 Milestone: Sprint 1 — Infraestructura, Autenticación y Legajos Base
 
 ## 📋 Descripción General
 Este primer hito tiene como propósito establecer las bases técnicas estables y la arquitectura central del ecosistema de **FCC App**. El esfuerzo está concentrado en desplegar el entorno de desarrollo local automatizado, implementar el sistema de seguridad y control de accesos, y construir los módulos base de datos requeridos para la gestión operativa del taller mecánico (Clientes, Vehículos y Órdenes de Trabajo).
@@ -93,8 +100,3 @@ Para considerar que una tarea o Issue dentro de este hito está oficialmente **T
 *   [ ] El código fue subido a una rama de funcionalidad y cuenta con un *Pull Request* aprobado por otro desarrollador (Code Review).
 *   [ ] El endpoint o la interfaz fue testeada localmente simulando escenarios de error (datos duplicados, accesos no autorizados).
 
----
-
-## 📄 Documento Completo
-
-📄 [Ver Definition of Done Completa](https://docs.google.com/document/d/1NvzoTB8oe3wHfHJv03IEtbP_mNx4PglP8H0I8YvvtPk/edit?tab=t.0)
