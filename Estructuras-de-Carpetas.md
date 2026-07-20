@@ -136,3 +136,5 @@ docker-compose.yml               ← Orquestación local (Django + PostgreSQL + 
 * **Módulo Core de Control Centralizado (`core/`):** Protege la lógica transversal de la aplicación mediante la centralización de los flujos de autorización externa (Google OAuth), el control de acceso en rutas primarias (*Route Guards*) y el filtrado automático de cabeceras HTTP (*Interceptors*) encargado de adjuntar los tokens JWT y procesar la rotación de sesiones expiradas.
 * **Módulo Shared para la Coherencia UX/UI (`shared/`):** Reúne el kit básico de componentes modulares reutilizables y la paleta estilística visual establecida durante la etapa de prototipado en Figma. Esto asegura un lenguaje estético digital único y garantiza que la aplicación cumpla con las pautas de accesibilidad e integridad web fijadas por la institución.
 
+* **Estilizado y Sistema de Diseño con Tailwind CSS:** Se integra Tailwind CSS como framework utilitario de estilos para acelerar el desarrollo responsive, garantizar la fidelidad visual con los prototipos de Figma y mantener un lenguaje estético único (colores, espaciados y tipografías) a lo largo de todos los componentes de Angular.
+
