@@ -26,7 +26,6 @@
 ## 🔄📊Scrum y Gestión
 * [[Scrum y Gestión]]
   * [[Product Backlog]]
-  * [[Definition of Done]]
   * [[Gestión de Riesgos]]
   * [[Gestión de Comunicaciones]]
 
@@ -36,3 +35,6 @@
 ## 🎨 Maquetado
 * [[Design System (UI)]]
 * [[Maquetado]]
+
+## ✅ Definition of Done
+  * [[Definition of Done]]
