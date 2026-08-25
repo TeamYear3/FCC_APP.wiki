@@ -26,6 +26,8 @@
 ## 🔄📊Scrum y Gestión
 * [[Scrum y Gestión]]
   * [[Product Backlog]]
+  * [Reuniones Scrum](Reuniones-Scrum)
+
   * [[Gestión de Riesgos]]
   * [[Gestión de Comunicaciones]]
 
