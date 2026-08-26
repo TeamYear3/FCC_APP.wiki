@@ -72,7 +72,7 @@ Registro de las reuniones y ceremonias realizadas durante los sprints del proyec
 ## Sprint 2: Operaciones, Presupuestos, Turnos y Facturación (Junio - Agosto 2026 - Sprint en Curso)
 ### Sprint Planning
 *   **Fecha:** 15/06/2026
-*   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian  (se incorpora al equipo de desarrollo en este sprint), Aerosa Ignacio (comunica que por situaciones laborales no teniendo tiepo para dedicarle al desarrollo decide rendir libre las materias).
+*   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian  (se incorpora al equipo de desarrollo en este sprint), Aerosa Ignacio (comunica que por situaciones laborales no estaba teniendo tiempo para dedicarle al desarrollo y decide rendir libre las materias).
 *   **Temas tratados:**
     *   Reorganización del equipo ante la incorporación de Cristian Vargas.
     *   Diseño del modelo de presupuestos (mano de obra y repuestos) y cálculo automático de totales.
