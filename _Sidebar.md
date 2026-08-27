@@ -22,6 +22,10 @@
   * [[Modelo de Datos]]
   * [[Modelo de Datos No relacional]]
 
+## ⚙️ Gestión de la Configuración
+
+   * [Gestión de la Configuración](Gestión-de-la-Configuración)
+
 
 ## 🔄📊Scrum y Gestión
 * [[Scrum y Gestión]]
