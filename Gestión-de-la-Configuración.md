@@ -1,15 +1,11 @@
 # ⚙️ Gestión de la Configuración
 
-Documentación de las prácticas utilizadas para controlar y gestionar los cambios del proyecto, el código fuente y sus diferentes versiones.
+La gestión de la configuración establece las prácticas, herramientas y procedimientos utilizados para controlar los cambios del proyecto FCC App durante todo su ciclo de desarrollo.
 
-## Control de versiones
+Su objetivo es garantizar la integridad del código fuente, la trazabilidad de las modificaciones, el control de versiones y la consistencia entre los diferentes componentes del sistema.
 
-## Estrategia de ramas
+---
 
-## Commits
+## Documento Completo
 
-## Pull Requests
-
-## Gestión de cambios
-
-## Configuración del proyecto
+📄 Ver Documento de Gestión de la Configuración
