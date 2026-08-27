@@ -8,4 +8,6 @@ Su objetivo es garantizar la integridad del código fuente, la trazabilidad de l
 
 ## Documento Completo
 
-📄 Ver Documento de Gestión de la Configuración (https://docs.google.com/document/d/1sWYJ2IBNz2OA32cBIncOvGdtgwvsvqxbrGv_77VDpOw/edit?tab=t.0)
+📄 [Ver Documento de Gestión de la Configuración] (https://docs.google.com/document/d/1sWYJ2IBNz2OA32cBIncOvGdtgwvsvqxbrGv_77VDpOw/edit?tab=t.0)
+
+
