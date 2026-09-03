@@ -26,6 +26,10 @@
 
    * [Gestión de la Configuración](Gestión-de-la-Configuración)
 
+## 🧪 Testing
+
+- [Testing](Testing)
+
 
 ## 🔄📊Scrum y Gestión
 * [[Scrum y Gestión]]
