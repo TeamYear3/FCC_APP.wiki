@@ -2,15 +2,15 @@
 
 El proceso de aseguramiento de la calidad (QA) y pruebas de software en **FCC_APP** reúne la estrategia, planificación, ejecución y certificación de resultados obtenidos a lo largo del ciclo de vida del proyecto.
 
-El marco metodológico adopta los lineamientos del estándar internacional **IEEE Std 829-2008** (*Master Test Plan*) y las directrices del **ISTQB**, articulados con las ceremonias de Scrum y los acuerdos de la **Definition of Done (DoD)** de los Sprints 2 y 3.
+El marco metodológico adopta los lineamientos del estándar internacional **IEEE Std 829-2008** y las directrices del **ISTQB**, articulados con las ceremonias de Scrum y los acuerdos de la **Definition of Done (DoD)** de los Sprints 2 y 3.
 
 ---
 
-## 📄 Documento Maestro Formal
+## 📄 Documento Formal
 
 El plan completo, detallado y exhaustivo se encuentra versionado en el repositorio oficial:
 
-👉 **[Ver Plan Maestro de Pruebas de Software (IEEE 829)](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/PLAN_DE_PRUEBAS_DE_SOFTWARE.md)**  
+👉 **[Ver Plan de Pruebas de Software (IEEE 829)](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/PLAN_DE_PRUEBAS_DE_SOFTWARE.md)**  
 *(Ruta local en repositorio: [`FCC_APP/docs/PLAN_DE_PRUEBAS_DE_SOFTWARE.md`](file:///c:/Users/av-cr/OneDrive/Escritorio/Integrador-fullstack/FCC_APP/docs/PLAN_DE_PRUEBAS_DE_SOFTWARE.md))*
 
 ---
