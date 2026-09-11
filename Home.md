@@ -42,8 +42,11 @@ Además, incorpora un Portal de Transparencia que permite a los clientes consult
 | [[Requerimientos]] |
 | [[Casos de Uso]] |
 | [[Arquitectura y Diseño]] |
+| [[Gestión de la Configuración]] |
+| [[Testing]] |
 | [[Scrum y Gestión]] |
 | [[Matriz de Trazabilidad]] |
 | [[Maquetado]] |
+| [[Definition of Done]] |
 
 </div>

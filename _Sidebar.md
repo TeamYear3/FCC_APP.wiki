@@ -24,11 +24,11 @@
 
 ## ⚙️ Gestión de la Configuración
 
-   * [Gestión de la Configuración](Gestión-de-la-Configuración)
+   * [Plan de Gestión de la Configuración](Gestión-de-la-Configuración)
 
-## 🧪 Testing
+## 🧪 Testing y Calidad
 
-- [Testing](Testing)
+- [Plan de Pruebas de Software](Testing)
 
 
 ## 🔄📊Scrum y Gestión
