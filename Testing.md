@@ -35,7 +35,7 @@ Carpeta con las 28 capturas de pantalla tomadas directamente sobre el entorno en
 
 ### 5. 📋 Gestión Ágil en GitHub Projects (Tablero Kanban)
 Seguimiento ágil del testing integrando la columna **`Testing (QA)`** y el hito **Milestone Sprint 3**.
-* 🔗 **[Ver Tablero Kanban de GitHub](https://github.com/orgs/TeamYear3/projects/1)**
+* 🔗 **[Ver Tablero Kanban de GitHub](https://github.com/orgs/TeamYear3/projects/2)**
 
 ---
 
