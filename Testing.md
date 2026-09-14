@@ -12,7 +12,7 @@ A continuación se presentan los accesos directos a los documentos formales de l
 
 ### 1. 📄 Plan Maestro de Pruebas de Software (IEEE 829)
 Documento formal elaborado bajo los estándares **IEEE 829** e **ISO/IEC/IEEE 29119**. Contiene los 12 apartados normativos: alcance funcional, enfoque de pruebas, criterios de aceptación, matriz de responsabilidades RACI, gestión de riesgos y glosario técnico de 55 términos.
-* 🔗 **[Abrir Documento Plan de Pruebas (.docx)](https://github.com/TeamYear3/FCC_APP/raw/develop/testing/Plan_de_Pruebas_de_Software_FCC_APP.docx)** *(o enlace a Google Docs)*
+* 🔗 **[Abrir Documento Plan de Pruebas (.docx)](https://docs.google.com/document/d/1qEy4mbyvQV0UoxtCJiI0nAKX3hFCCW8N/edit#heading=h.l3q7y4depvns)** *(o enlace a Google Docs)*
 
 ---
 
@@ -24,8 +24,7 @@ Matriz completa de ejecución estructurada según la plantilla oficial de la cá
 
 ### 3. 🐞 Reporte Oficial de Defectos (3 Bugs del Sprint 3)
 Informe técnico de las 3 incidencias detectadas, asignadas y resueltas durante el ciclo de testing en el tablero Kanban, siguiendo la plantilla oficial de reporte de bugs del ISPC.
-* 🔗 **[Abrir Reporte de Defectos (.docx)](https://github.com/TeamYear3/FCC_APP/raw/develop/testing/REPORTE_DE_BUGS_FCC_APP.docx)** *(o enlace a Google Docs)*
-
+* 🔗 **[Abrir Reporte de Defectos (.docx)](https://github.com/TeamYear3/FCC_APP/raw/develop/testing/REPORTE_DE_BUGS_FCC_APP.docx)** 
 ---
 
 ### 4. 🖼️ Banco de Evidencias de Ejecución (28 Capturas Reales)
