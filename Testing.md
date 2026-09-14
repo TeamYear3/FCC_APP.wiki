@@ -18,13 +18,13 @@ Documento formal elaborado bajo los estándares **IEEE 829** e **ISO/IEC/IEEE 29
 
 ### 2. 📊 Planilla de Casos de Prueba (25 Casos en 5 Módulos)
 Matriz completa de ejecución estructurada según la plantilla oficial de la cátedra. Incluye un **Dashboard ejecutivo con KPIs** y 5 pestañas detalladas (5 casos por módulo) con precondiciones, pasos, datos de prueba y resultado (`PASS`), con hipervínculos a cada captura.
-* 🔗 **[Abrir Planilla de Casos de Prueba (.xlsx)](https://github.com/TeamYear3/FCC_APP/raw/develop/testing/Planilla_Casos_de_Prueba_FCC_APP.xlsx)** *(o enlace a Google Sheets)*
+* 🔗 **[Abrir Planilla de Casos de Prueba (.xlsx)](https://docs.google.com/spreadsheets/d/1IJagQ6Pn4kKdV2WCmcWQjG4qhuQXTHCQ/edit?gid=1952750266#gid=1952750266)** 
 
 ---
 
 ### 3. 🐞 Reporte Oficial de Defectos (3 Bugs del Sprint 3)
 Informe técnico de las 3 incidencias detectadas, asignadas y resueltas durante el ciclo de testing en el tablero Kanban, siguiendo la plantilla oficial de reporte de bugs del ISPC.
-* 🔗 **[Abrir Reporte de Defectos (.docx)](https://github.com/TeamYear3/FCC_APP/raw/develop/testing/REPORTE_DE_BUGS_FCC_APP.docx)** 
+* 🔗 **[Abrir Reporte de Defectos (.docx)](https://docs.google.com/document/d/1xhB8Jn7Rx_geiwOX-h1DWB2V69qoJbzDvezRl3XlD3Q/edit?tab=t.0)** 
 ---
 
 ### 4. 🖼️ Banco de Evidencias de Ejecución (28 Capturas Reales)
