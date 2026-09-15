@@ -12,28 +12,16 @@ A continuación se presentan los accesos directos a los documentos formales de l
 
 ### 1. 📄 Plan Maestro de Pruebas de Software (IEEE 829)
 Documento formal elaborado bajo los estándares **IEEE 829** e **ISO/IEC/IEEE 29119**. Contiene los 12 apartados normativos: alcance funcional, enfoque de pruebas, criterios de aceptación, matriz de responsabilidades RACI, gestión de riesgos y glosario técnico de 55 términos.
-* 🔗 **[Abrir Documento Plan de Pruebas (.docx)](https://docs.google.com/document/d/1qEy4mbyvQV0UoxtCJiI0nAKX3hFCCW8N/edit#heading=h.l3q7y4depvns)** *(o enlace a Google Docs)*
-
+* 🔗 **[Abrir Documento Plan de Pruebas (.docx)](https://docs.google.com/document/d/1nkOR1U7kPirp7F6qVnUBY3eSS-FwRILIlkm6FWIlEfQ/edit?tab=t.0)** 
 ---
 
 ### 2. 📊 Planilla de Casos de Prueba (25 Casos en 5 Módulos)
 Matriz completa de ejecución estructurada según la plantilla oficial de la cátedra. Incluye un **Dashboard ejecutivo con KPIs** y 5 pestañas detalladas (5 casos por módulo) con precondiciones, pasos, datos de prueba y resultado (`PASS`), con hipervínculos a cada captura.
-* 🔗 **[Abrir Planilla de Casos de Prueba (.xlsx)](https://docs.google.com/spreadsheets/d/1IJagQ6Pn4kKdV2WCmcWQjG4qhuQXTHCQ/edit?gid=1952750266#gid=1952750266)** 
+* 🔗 **[Abrir Planilla de Casos de Prueba (.xlsx)](https://docs.google.com/spreadsheets/d/1G1sieunqL3PWvMLJGpKuVqlDWKt7nbDPNPHlztjlB_g/edit?gid=1516008392#gid=1516008392)** 
 
 ---
 
-### 3. 🐞 Reporte Oficial de Defectos (3 Bugs del Sprint 3)
-Informe técnico de las 3 incidencias detectadas, asignadas y resueltas durante el ciclo de testing en el tablero Kanban, siguiendo la plantilla oficial de reporte de bugs del ISPC.
-* 🔗 **[Abrir Reporte de Defectos (.docx)](https://docs.google.com/document/d/1xhB8Jn7Rx_geiwOX-h1DWB2V69qoJbzDvezRl3XlD3Q/edit?tab=t.0)** 
----
-
-### 4. 🖼️ Banco de Evidencias de Ejecución (28 Capturas Reales)
-Carpeta con las 28 capturas de pantalla tomadas directamente sobre el entorno en ejecución (frontend Angular, API en Postman, consola de pruebas unitarias y validaciones de base de datos).
-* 🔗 **[Explorar Carpeta de Evidencias](https://github.com/TeamYear3/FCC_APP/tree/develop/testing/evidencias)** *(o enlace a carpeta de Google Drive)*
-
----
-
-### 5. 📋 Gestión Ágil en GitHub Projects (Tablero Kanban)
+### 3. 📋 Gestión Ágil en GitHub Projects (Tablero Kanban)
 Seguimiento ágil del testing integrando la columna **`Testing (QA)`** y el hito **Milestone Sprint 3**.
 * 🔗 **[Ver Tablero Kanban de GitHub](https://github.com/orgs/TeamYear3/projects/2)**
 
