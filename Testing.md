@@ -28,37 +28,29 @@ Seguimiento ágil del testing integrando la columna **`Testing (QA)`** y el hito
 ---
 
 ## 🔗 Matriz de Trazabilidad (Historias de Usuario ↔ Casos de Prueba)
-
 Para garantizar la cobertura total de los requerimientos, cada caso de prueba se encuentra vinculado con su Historia de Usuario (HU) y sus criterios de aceptación:
-
 | Historia de Usuario (HU) | Criterio de Aceptación Validado | Casos de Prueba (TC) | Módulo del Sistema | Estado |
 |---|---|---|---|:---:|
-| **HU-01: Visualización Pública** | Carga de banner, catálogo de servicios y acceso a login. | `TEST-G-001` | Módulo 1: Invitado | **PASS** |
-| **HU-02: Control de Acceso y Rutas** | Redirección 403 y bloqueo 401 a peticiones anónimas a la API. | `TEST-G-002`, `TEST-G-004` | Módulo 1: Invitado | **PASS** |
-| **HU-03: Autenticación Local JWT** | Login emite par access/refresh; logout revoca en blacklist. | `TEST-L-001`, `TEST-L-003`, `TEST-L-005` | Módulo 2: Auth | **PASS** |
-| **HU-04: Google Sign-In** | Autenticación social federada con emisión de token JWT. | `TEST-L-002` | Módulo 2: Auth | **PASS** |
-| **HU-05: Control de Roles (RBAC)** | `RoleGuard` restringe vistas de administración a clientes. | `TEST-L-004` | Módulo 2: Auth | **PASS** |
-| **HU-06: Gestión de Clientes** | Validación fiscal de DNI/CUIT y unicidad en PostgreSQL. | `TEST-D-001`, `TEST-D-004`, `TEST-DB-003`, `TEST-DB-004` | Módulo 3 y 4 | **PASS** |
-| **HU-07: Gestión de Vehículos** | Formato de patente Mercosur/Tradicional y borrado lógico. | `TEST-D-002`, `TEST-D-005`, `TEST-DB-001` | Módulo 3 y 4 | **PASS** |
-| **HU-08: Gestión de Órdenes y Turnos** | Máquina de estados de OT, presupuestos y control de sobrecupo. | `TEST-G-005`, `TEST-D-003`, `TEST-DB-002`, `TEST-P-001`, `TEST-P-005` | Módulo 1, 3, 4 y 5 | **PASS** |
-| **HU-09: Portal Cliente** | Consulta de estado con patente y aprobación digital. | `TEST-G-003`, `TEST-P-004` | Módulo 1 y 5 | **PASS** |
-| **HU-10: Inspección Fotográfica** | Carga de fotos de daños y diagnóstico adjuntas a la orden. | `TEST-P-002` | Módulo 5: Taller | **PASS** |
-| **HU-11: Facturación Fiscal** | Emisión de comprobantes fiscales con CAE mock de ARCA. | `TEST-P-003` | Módulo 5: Taller | **PASS** |
-
+| **HU-01: Registro de Usuarios** | Creación de cuenta cliente (201), validación de contraseñas desiguales, rechazo de email duplicado (400), formato de email y recuperación de password. | `TEST-REG-001`, `TEST-REG-002`, `TEST-REG-003`, `TEST-REG-004`, `TEST-REG-005` | Módulo 1: Ingreso y Registro | **PASS** |
+| **HU-02: Autenticación Local JWT** | Login emite par access/refresh (200), rechazo con mensaje genérico ante password errónea (401) y logout seguro. | `TEST-LOG-001`, `TEST-LOG-003` | Módulo 2: Login y Auth | **PASS** |
+| **HU-03: Google Sign-In** | Autenticación social federada con validación de id_token e inicio de sesión en la SPA. | `TEST-LOG-002` | Módulo 2: Login y Auth | **PASS** |
+| **HU-04: Control de Roles (RBAC)** | `RoleGuard` intercepta intentos de acceso de clientes a rutas de `/admin` y redirige a denegación (403). | `TEST-LOG-004` | Módulo 2: Login y Auth | **PASS** |
+| **HU-05: Cierre de Sesión Seguro** | Invalidación y guardado del refresh token en Blacklist impidiendo reutilización de sesiones viejas. | `TEST-LOG-005` | Módulo 2: Login y Auth | **PASS** |
+| **HU-06: Gestión de Clientes** | Alta con validación fiscal de DNI/CUIT (201), edición reactiva sin recarga, unicidad en BD y protección `models.PROTECT`. | `TEST-CRUD-001`, `TEST-CRUD-004`, `TEST-BD-003`, `TEST-BD-004` | Módulo 3 y 4 | **PASS** |
+| **HU-07: Gestión de Vehículos** | Validación de patente Mercosur/Tradicional, serialización de tipos en DRF y borrado lógico (*soft-delete* `activo=False`). | `TEST-CRUD-002`, `TEST-CRUD-005`, `TEST-BD-001` | Módulo 3 y 4 | **PASS** |
+| **HU-08: Gestión de Órdenes y Kanban** | Máquina de estados de OT, cálculo de IVA en presupuestos, persistencia *Read-after-Write*, aislamiento transaccional y WebSockets. | `TEST-CRUD-003`, `TEST-BD-002`, `TEST-BD-005`, `TEST-PRO-001`, `TEST-PRO-005` | Módulo 3, 4 y 5 | **PASS** |
+| **HU-09: Portal Cliente y Aprobación** | Acceso a cotización técnica y aprobación digital de presupuesto cambiando la OT a `APROBADO`. | `TEST-PRO-004` | Módulo 5: Funciones Propias | **PASS** |
+| **HU-10: Inspección Fotográfica** | Carga de fotos de daños y diagnósticos vinculadas a la OT en Cloudinary y visualización en galería. | `TEST-PRO-002` | Módulo 5: Funciones Propias | **PASS** |
+| **HU-11: Facturación Fiscal ARCA** | Emisión de factura legal A/B con asignación de CAE mock determinista (`74321890123456`) y generación de PDF. | `TEST-PRO-003` | Módulo 5: Funciones Propias | **PASS** |
 ---
-
 ## 🐛 Resumen de Defectos (Bugs) Gestionados en Sprint 3
-
 | ID Bug | Título de la Incidencia | Módulo | Responsable | Estado en Kanban |
 |:---:|---|---|---|:---:|
 | **BUG-01** | Validación de CUIT con Guiones en Registro de Clientes | Backend (`clientes`) | **Cristian Vargas** | `Done` ✅ |
 | **BUG-02** | Recálculo de Total en Presupuesto al Eliminar Ítem | Frontend (`ordenes`) | **Laura Zárate** | `Done` ✅ |
 | **BUG-03** | Permitir Agendamiento de Turnos en Días Domingos | Backend / Frontend (`turnos`) | **Karina Quinteros** | `Done` ✅ |
-
 ---
-
 ## 👥 Equipo de Calidad y Matriz de Responsabilidades (RACI)
-
 * **Cristian Vargas:** QA Lead & Fullstack Developer — Diseño de casos backend, pruebas de API y suite automatizada.
 * **Laura Zárate:** Product Manager & Scrum Master — Aprobación de criterios de aceptación, pruebas de UX/UI y presupuestos.
 * **Karina Quinteros:** DevOps Lead & Tester — Configuración de entornos Docker, verificación de integridad de base de datos y turnos.
