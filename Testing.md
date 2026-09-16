@@ -21,19 +21,9 @@ Matriz completa de ejecución estructurada según la plantilla oficial de la cá
 
 ---
 
-### 3. 🐞 Reporte Oficial de Defectos (3 Bugs del Sprint 3)
-Informe técnico de las 3 incidencias detectadas, asignadas y resueltas durante el ciclo de testing en el tablero Kanban, siguiendo la plantilla oficial de reporte de bugs del ISPC.
-* 🔗 **[Abrir Reporte de Defectos (.docx)](https://docs.google.com/document/d/1xhB8Jn7Rx_geiwOX-h1DWB2V69qoJbzDvezRl3XlD3Q/edit?tab=t.0)** 
-
 ---
 
-### 4. 🖼️ Banco de Evidencias de Ejecución (28 Capturas Reales)
-Registro de capturas de pantalla tomadas directamente sobre el entorno en ejecución (frontend Angular, API en Postman, consola de pruebas unitarias y comprobaciones en base de datos). Las evidencias se encuentran articuladas e hipervinculadas directamente por fila dentro de la planilla oficial de pruebas:
-* 🔗 **[Consultar Evidencias en la Planilla de Casos de Prueba](https://docs.google.com/spreadsheets/d/1G1sieunqL3PWvMLJGpKuVqlDWKt7nbDPNPHlztjlB_g/edit?gid=1516008392#gid=1516008392)** *(o enlace a carpeta de Google Drive)*
-
----
-
-### 5. 📋 Gestión Ágil en GitHub Projects (Tablero Kanban)
+### 3. 📋 Gestión Ágil en GitHub Projects (Tablero Kanban)
 Seguimiento ágil del testing integrando la columna **`Testing (QA)`** y el hito **Milestone Sprint 3**.
 * 🔗 **[Ver Tablero Kanban de GitHub](https://github.com/orgs/TeamYear3/projects/2)**
 
