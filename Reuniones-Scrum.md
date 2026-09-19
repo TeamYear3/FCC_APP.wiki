@@ -69,7 +69,7 @@ Registro de las reuniones y ceremonias realizadas durante los sprints del proyec
 
 ---
 
-## Sprint 2: Operaciones, Presupuestos, Turnos y Facturación (Junio - Agosto 2026 - Sprint en Curso)
+## Sprint 2: Operaciones, Presupuestos, Turnos y Facturación (Junio - Agosto 2026)
 ### Sprint Planning
 *   **Fecha:** 15/06/2026
 *   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian  (se incorpora al equipo de desarrollo en este sprint), Aerosa Ignacio (comunica que por situaciones laborales no estaba teniendo tiempo para dedicarle al desarrollo y decide rendir libre las materias).
@@ -95,31 +95,47 @@ Registro de las reuniones y ceremonias realizadas durante los sprints del proyec
 
 
 ### Sprint Review
-*   **Fecha:** (Pendiente al cierre del Sprint 2)
-*   **Participantes:** (Pendiente)
-*   **Resultado:** (Pendiente)
-*   **Observaciones:** (Pendiente)
+*   **Fecha:** 31/08/2026
+*   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian, Full Check Car (Leonel - Cliente), Prof. Ramiro Ceballos, Prof. María Florencia García Zavia.
+*   **Resultado:** **Evidencia 4 (Sprint 2) APROBADA**. Se cumplieron los 4 puntos del sprint y se superaron ampliamente los mínimos del proyecto: 45 endpoints API, 20 vistas navegables, 17 modelos de datos. Implementación exitosa del proceso de negocio complejo: *Orden de Trabajo con máquina de estados, ítems, historial y adjuntos*.
+*   **Observaciones y Feedback Recibido:**
+    *   **Feedback Docente (Prof. Ramiro Ceballos):** Aprobó la evidencia destacando el alto esfuerzo por persona. Señaló 2 tareas mandatorias para el Sprint 3: 1) Justificar documentalmente la persistencia de datos en MongoDB (actualmente en `docker-compose.yml` pero sin uso activo); 2) Retirar del control de versiones (`git`) los archivos de test/configuración con `SECRET_KEY`.
+    *   **Feedback Docente (Prof. Florencia García Zavia):** Destacó el planteo en Figma alineado a los requerimientos funcionales. Recordó clarificar la diferencia técnica entre wireframes de baja fidelidad (estructurales, sin color) y los prototipos de alta fidelidad presentados.
+    *   **Feedback Cliente (Full Check Car - Leonel):**
+        *   **Perfil Mobile-First:** Confirmó que su operación en el taller es 100% mediante teléfono celular (no utiliza PC fija).
+        *   **Reordenamiento del Dashboard:** Solicitó priorizar en la pantalla inicial las órdenes de trabajo en desarrollo y urgentes (según su complejidad) en sustitución del panel de facturación.
+        *   **Datos de Vehículos:** Solicitó agregar los campos obligatorios `Número de Chasis` (crucial para pedir repuestos) y `Tipo de Combustible` (Nafta, Diésel, GNC).
+        *   **Creación Rápida On-the-Fly:** Solicitó incluir botones directos para registrar *"Nuevo Cliente"* y *"Nuevo Vehículo"* dentro del flujo de la Orden de Trabajo.
+        *   **Flexibilidad en Pagos:** Permitir cerrar órdenes como **"Cobradas"** e indicar el medio de pago (efectivo, transferencia, tarjeta) de forma independiente a la emisión obligatoria de factura fiscal AFIP.
+        *   **Evidencias y Checklist:** Requirió soporte para subir **fotos como evidencia** a las órdenes y desarrollar un **checklist interactivo con autocompletado/sugerencias** para tareas frecuentes.
 
 ### Retrospectiva
-*   **Fecha:** (Pendiente al cierre del Sprint 2)
-*   **Participantes:** (Pendiente)
-*   **¿Qué funcionó bien?:** (Pendiente)
-*   **¿Qué mejorar?:** (Pendiente)
+*   **Fecha:** 31/08/2026
+*   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian.
+*   **¿Qué funcionó bien?:** Excelente capacidad de adaptación y trabajo en equipo para alcanzar un MVP muy robusto (45 endpoints, 20 vistas). Validación directa y muy positiva con el cliente en la demo en vivo.
+*   **¿Qué mejorar?:** Reforzar las prácticas de seguridad y sanitización de repositorios (no subir credenciales a Git). Mantener la documentación técnica de arquitectura (MongoDB y Figma) al día y priorizar el diseño responsivo *Mobile-First* en cada componente frontend.
 
----
 
-## Sprint 3: (Futuro Sprint - Pendiente de Planificación)
+## Sprint 3: Estabilización, Refactor y Mejoras de Usabilidad Móvil (Septiembre 2026)
 
 ### Sprint Planning
-*   **Fecha:** Pendiente
-*   **Participantes:** Pendiente
-*   **Temas tratados:** Pendiente
-*   **Decisiones:** Pendiente
+*   **Fecha:** 01/09/2026
+*   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian.
+*   **Temas tratados:**
+    *   Cumplimiento de correcciones mandatorias fijadas por la cátedra para la Evidencia 4 (Sanitización de Git y justificación NoSQL).
+    *   Implementación de las mejoras de usabilidad móvil y requerimientos solicitados por el cliente (*Full Check Car*).
+    *   Mantener la premisa de usar el Sprint 3 para testing intensivo, corrección de deuda técnica y estabilización general del MVP.
+*   **Decisiones:**
+    *   **Seguridad:** Purgar del control de versiones los archivos de test con `SECRET_KEY` y migrar todas las claves sensibles a variables de entorno (`.env`).
+    *   **Persistencia MongoDB:** Definir la estrategia de persistencia NoSQL para registros no estructurados/auditoría e integrarla en la documentación.
+    *   **Dashboard & Mobile-First:** Reestructurar el dashboard principal para destacar órdenes activas/urgentes y optimizar la responsividad móvil general.
+    *   **Legajos & Flujo OT:** Agregar campos `Chasis` y `Combustible` en vehículos, habilitar botones de alta rápida de clientes/vehículos desde la OT, y flexibilizar el estado "Cobrado" independientemente de la facturación AFIP.
+    *   **UX Avanzada:** Implementar sugerencias predictivas en el checklist de trabajos y subida de fotografías desde la cámara móvil.
 
-### Daily Scrum
-*   **Fecha:** Pendiente
-*   **Participantes:** Pendiente
-*   **Resumen de Avances:** Pendiente
+### Daily Scrum (WhatsApp)
+*   **Fecha:** Seguimiento diario asíncrono y alineación técnica los sábados.
+*   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian.
+*   **Resumen de Avances:** (En curso)
 
 ### Sprint Review
 *   **Fecha:** Pendiente
@@ -132,7 +148,6 @@ Registro de las reuniones y ceremonias realizadas durante los sprints del proyec
 *   **Participantes:** Pendiente
 *   **¿Qué funcionó bien?:** Pendiente
 *   **¿Qué mejorar?:** Pendiente
-
 ---
 
 ## Sprint 4: (Futuro Sprint - Pendiente de Planificación)
