@@ -14,6 +14,7 @@
 
 ## 👥 Casos de Uso
 * [[Casos de Uso]]
+* [[Flujos de Trabajo Operativos]]
 
 ## 💻 Arquitectura y Diseño
 
