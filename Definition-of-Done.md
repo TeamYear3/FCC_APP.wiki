@@ -106,4 +106,4 @@ Este documento establece las condiciones técnicas, operativas y de proceso que 
 ---
 
 > [!NOTE]
-> Esta Definition of Done aplica a todas las tarjetas del Sprint 3 (**TK073 al TK105**) como garantía de calidad y estándar de entrega técnica para el proyecto FCC_APP.
+> Esta Definition of Done aplica a todas las tarjetas del Sprint 3 (**TK073 al TK127**) como garantía de calidad y estándar de entrega técnica para el proyecto FCC_APP.
