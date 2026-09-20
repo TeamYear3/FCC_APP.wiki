@@ -8,7 +8,7 @@ En esta sección se documentan los diagramas visuales y mapas de interacción pa
 
 > [!TIP]
 > **en Canva:**  
-> Puedes consultar y editar los diagramas originales directamente en Canva a través del siguiente enlace:  
+> Puedes consultar los diagramas originales directamente en Canva a través del siguiente enlace:  
 > 🔗 [Ver Flujos de Trabajo en Canva](https://www.canva.com/design/DAHQoCXMFlo/d7ljXBerydg90vB7hSSweQ/edit)
 
 ---
