@@ -7,9 +7,9 @@ En esta sección se documentan los diagramas visuales y mapas de interacción pa
 ## 🔗 Enlace al Proyecto de Origen
 
 > [!TIP]
-> **Edición en Canva:**  
+> **en Canva:**  
 > Puedes consultar y editar los diagramas originales directamente en Canva a través del siguiente enlace:  
-> 🔗 [Ver/Editar Flujos de Trabajo en Canva](https://www.canva.com/design/DAHQoCXMFlo/d7ljXBerydg90vB7hSSweQ/edit)
+> 🔗 [Ver Flujos de Trabajo en Canva](https://www.canva.com/design/DAHQoCXMFlo/d7ljXBerydg90vB7hSSweQ/edit)
 
 ---
 
