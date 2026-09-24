@@ -18,6 +18,7 @@ Documento formal elaborado bajo los estándares **IEEE 829** e **ISO/IEC/IEEE 29
 ### 2. 📊 Planilla de Casos de Prueba (25 Casos en 5 Módulos)
 Matriz completa de ejecución estructurada según la plantilla oficial de la cátedra. Incluye un **Dashboard ejecutivo con KPIs** y 5 pestañas detalladas (5 casos por módulo) con precondiciones, pasos, datos de prueba y resultado (`PASS`), con hipervínculos a cada captura.
 * 🔗 **[Abrir Planilla de Casos de Prueba (.xlsx)](https://docs.google.com/spreadsheets/d/1G1sieunqL3PWvMLJGpKuVqlDWKt7nbDPNPHlztjlB_g/edit?gid=1516008392#gid=1516008392)** 
+* 🔗 **[Evidencias Casos de Prueba](https://drive.google.com/drive/folders/1_pmL-S4rYMZL6he16oHeD-hjoYk3IXKQ?usp=drive_link)** 
 
 ---
 
