@@ -170,7 +170,7 @@ Transicionar de la ejecución de pruebas manuales hacia la automatización por c
 
 ### Sprint Planning
 *   **Fecha:** 01/10/2026
-*   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian.
+*   **Participantes:**  Quinteros Karina (Scrum Master), Vargas Cristian (Product Manager), Zarate Laura (Lead Developer).
 *   **Temas tratados:**
     *   Corrección de la falla crítica reportada por el cliente en el Sprint Review (bloqueo de captura de caracteres en la descripción de OT desde teclados móviles - TK217).
     *   Transición del testing manual hacia la Automatización de Pruebas por capas (Backend DRF, API Postman/Newman y E2E Playwright con Page Object Model) según los requerimientos de la cátedra de V&V.
