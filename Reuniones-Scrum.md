@@ -85,6 +85,7 @@ Registro de las reuniones y ceremonias realizadas durante los sprints del proyec
     *   **Reserva del Sprint 3 para Estabilización:** Se decide dejar el Sprint 3 libre de nuevos requerimientos funcionales planificados, destinándolo exclusivamente a tareas de debugging, testing intensivo, resolución de deuda técnica y creación de nuevos tickets correctivos que surjan de las pruebas.
     *   *Adelanto de Historias:* Adelantar las historias US-21 (kilometraje avanzado) y US-22 (calendario de turnos) para acelerar la madurez de la UI.
     *   *Asignación de TODOs:* Cristian Vargas y los compañeros asignados se encargarán de finalizar las tareas en TODO del Kanban (Facturación ARCA, flujos visuales y recuperación de contraseñas) antes del cierre del sprint.
+
 ### Daily Scrum (WhatsApp)
 *   **Fecha:** Seguimiento diario asíncrono y alineación técnica los sábados.
 *   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian.
@@ -135,7 +136,13 @@ Registro de las reuniones y ceremonias realizadas durante los sprints del proyec
 ### Daily Scrum (WhatsApp)
 *   **Fecha:** Seguimiento diario asíncrono y alineación técnica los sábados.
 *   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian.
-*   **Resumen de Avances:** (En curso)
+*   **Resumen de Avances:** Fecha: Seguimiento diario asíncrono y alineación técnica los sábados.
+Participantes: Quinteros Karina, Zarate Laura, Vargas Cristian.
+Resumen de Avances:
+    *   Fase 1 (Seguridad, Sanitización y Persistencia NoSQL): Laura Z. purgó del control de versiones los archivos de prueba con claves expuestas (SECRET_KEY) y migró todas las variables sensibles al archivo .env. Cristian V. estructuró la capa de persistencia NoSQL en MongoDB para la auditoría de eventos y lectura de datos técnicos no estructurados.
+    *   Fase 2 (Usabilidad Móvil, Legajos y Admisión OT): Laura Z. optimizó la responsividad mobile del Dashboard principal y rediseñó el formulario de admisión de OTs (incorporando campos Chasis/Combustible y modales de alta rápida in-situ). Karina Q. ajustó la máquina de estados para flexibilizar la transición a "Cobrado" e integró sugerencias predictivas en la carga de diagnósticos.
+    *   Fase 3 (Testing Intensivo y Corrección de Deuda Técnica): Karina Q. confeccionó el Plan de Pruebas y la planilla de Test Cases manuales para la Evidencia de V&V. Cristian V. refactorizó consultas ORM en Django para eliminar peticiones N+1 y normalizó los campos vacíos de chasis. Laura Z. implementó el componente FieldErrorComponent para la presentación estandarizada de errores de validación en formularios.
+
 
 ### Sprint Review
 *   **Fecha:**  Septiembre 2026 (Fin de Sprint 3)
@@ -159,14 +166,28 @@ Reforzar la estandarización del manejo de errores en frontend y backend para ev
 Transicionar de la ejecución de pruebas manuales hacia la automatización por capas (Backend DRF, API Newman y E2E Playwright) y la evaluación formal de accesibilidad (WCAG 2.2 AA) durante el Sprint 4.
 ---
 
-## Sprint 4: (Futuro Sprint - Pendiente de Planificación)
+## Sprint 4: Automatización de Pruebas, Accesibilidad WCAG 2.2 y Portal Cliente (Octubre 2026)
 
 ### Sprint Planning
+*   **Fecha:** 01/10/2026
+*   **Participantes:** Quinteros Karina, Zarate Laura, Vargas Cristian.
+*   **Temas tratados:**
+    *   Corrección de la falla crítica reportada por el cliente en el Sprint Review (bloqueo de captura de caracteres en la descripción de OT desde teclados móviles - TK217).
+    *   Transición del testing manual hacia la Automatización de Pruebas por capas (Backend DRF, API Postman/Newman y E2E Playwright con Page Object Model) según los requerimientos de la cátedra de V&V.
+    *   Evaluación y adecuación formal de Accesibilidad Web Nivel AA bajo la norma WCAG 2.2 (axe-core y meta de puntaje ≥ 90 en Lighthouse).
+    *   Desarrollo y despliegue del flujo completo del Portal Cliente (reserva online de turnos, consulta de historial de vehículos, aprobación/rechazo de presupuestos, descarga de comprobantes en PDF y notificaciones por correo).
+
+*   **Decisiones:**
+    *   Fix Móvil Prioritario (TK217): Desactivar el buffering de composición en Angular Forms ({ provide: COMPOSITION_BUFFER_MODE, useValue: false }) y añadir eventos (input) en el textarea de admisión de OT para garantizar la sincronización inmediata de caracteres en teclados predictivos móviles.
+    *   Automatización Backend & API (AUT-BE-01 / AUT-API-01): Desarrollar una suite de 12+ pruebas de integración en Django REST Framework (APITestCase) bajo el patrón AAA sobre PostgreSQL de prueba (TK213), y exportar la colección Postman v2.1 para ejecución automatizada en consola vía Newman CLI (TK214).
+    *   Automatización E2E Frontend (AUT-E2E-01): Implementar Playwright utilizando la arquitectura Page Object Model (POM) para automatizar en navegador real los 3 flujos críticos del sistema (Login parametrizado, Admisión de OTs y Reserva de turnos), incorporando atributos data-testid en los componentes de Angular (TK215).
+    *   Accesibilidad Web (ACC-01): Erradicar violaciones de impacto Critical/Serious mediante axe-core, alcanzar un puntaje de 90 o superior en Lighthouse y garantizar el recorrido 100% por teclado, contraste 4.5:1, etiquetas ARIA y compatibilidad con lectores de pantalla (NVDA) (TK216).
+    *   Portal Cliente & Facturación PDF (US-15 a US-22): Habilitar la solapa del cliente para la reserva online de citas, visualización de avance técnico con evidencias fotográficas, aprobación multicanal de presupuestos, descarga de comprobantes oficiales en PDF y notificaciones por email SMTP (TK201 a TK212).
+
+### Daily Scrum (WhatsApp)
+*   **Fecha:**  Seguimiento diario asíncrono y alineación técnica los sábados.
+*   **Participantes:**  Quinteros Karina, Zarate Laura, Vargas Cristian.
+*   **Resumen de Avances:** (En curso)
+
 ...
 
----
-
-## Sprint 5: (Futuro Sprint - Pendiente de Planificación)
-
-### Sprint Planning
-...
