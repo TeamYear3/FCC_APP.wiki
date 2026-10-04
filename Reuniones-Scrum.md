@@ -138,16 +138,25 @@ Registro de las reuniones y ceremonias realizadas durante los sprints del proyec
 *   **Resumen de Avances:** (En curso)
 
 ### Sprint Review
-*   **Fecha:** Pendiente
-*   **Participantes:** Pendiente
-*   **Resultado:** Pendiente
-*   **Observaciones:** Pendiente
+*   **Fecha:**  Septiembre 2026 (Fin de Sprint 3)
+*   **Participantes:** Leonel (Cliente / Product Owner), Laura (Full Stack Dev / Scrum Master)
+*   **Resultado:** Incremento de software del Sprint 3 demostrado y aprobado en sus funcionalidades principales de negocio (Admisión de vehículos, Órdenes de trabajo, Agenda de turnos y Registro de clientes), con una observación técnica registrada en la admisión de OTs para su corrección prioritaria.
+Observaciones: Durante la prueba del sistema en dispositivo móvil (Android / Chrome), Leonel reportó que al escribir la falla del vehículo en el campo "Descripción del Problema / Falla Fielmente Reportada", el teclado no registraba los caracteres ingresados y el contador permanecía congelado en 0/2000 caracteres. Al no reconocer los 5 caracteres mínimos obligatorios, el formulario quedaba en estado inválido y bloqueaba la confirmación de la Orden de Trabajo. Se diagnosticó la causa raíz (buffering de composición de Angular Forms en teclados predictivos de dispositivos móviles) y se registró el ticket de corrección TK217 para su solución inmediata.
 
 ### Retrospectiva
-*   **Fecha:** Pendiente
-*   **Participantes:** Pendiente
-*   **¿Qué funcionó bien?:** Pendiente
-*   **¿Qué mejorar?:** Pendiente
+
+*   **Fecha:** Septiembre 2026 (Fin de Sprint 3)
+*   **Participantes:** Laura (Full Stack Dev / Scrum Master), Karina (QA Frontend / UX), Cristian (QA Backend / API)
+
+*   **¿Que funcionó bien?:**
+Cumplimiento al 100% del plan de desarrollo funcional del CRUD completo y la máquina de estados para la gestión de Órdenes de Trabajo.
+Fluidez y agilidad en la comunicación asincrónica con el cliente a través del canal de WhatsApp.
+Elaboración inicial y estructuración del Plan de Pruebas y la planilla de Test Cases manuales según los lineamientos de la materia.
+
+*   **¿Que mejorar?:**
+Validar previamente los formularios interactivos en viewports y teclados móviles reales (Gboard / Android) antes de las entregas al cliente para evitar bloqueos por buffering de composición.
+Reforzar la estandarización del manejo de errores en frontend y backend para evitar exponer excepciones en código crudo o páginas HTML 500.
+Transicionar de la ejecución de pruebas manuales hacia la automatización por capas (Backend DRF, API Newman y E2E Playwright) y la evaluación formal de accesibilidad (WCAG 2.2 AA) durante el Sprint 4.
 ---
 
 ## Sprint 4: (Futuro Sprint - Pendiente de Planificación)
