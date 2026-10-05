@@ -444,8 +444,8 @@ Flujo de trabajo para pruebas:
    ng test --watch=false
    ```
 4. **Commits progresivos:** Realizar commits atómicos y secuenciales, verificando que los tests continúen pasando tras cada cambio.
-5. **Pull Request y revisión:** Abrir PR desde la rama personal hacia `develop` para revisión de código por un par.
-6. **Merge:** Integrar a `develop` solo tras aprobación de la PR y verificación de tests limpios.
+5. **Pull Request atómico y revisión:** Generar rama efímera (`feature/tk<ID>-<slug>` o `fix/tk<ID>-<slug>`) y abrir PR individual hacia `develop` para revisión de código por un par.
+6. **Merge y limpieza:** Integrar a `develop` solo tras aprobación de la PR y verificación de tests limpios, procediendo a la eliminación inmediata de la rama efímera y sincronización de la rama personal.
 
 ### 10.2 Gestión de Defectos
 
@@ -470,7 +470,10 @@ Flujo ante detección de anomalías:
   [Verificación de Suite Completa en Verde] 
          │
          ▼
-  [Pull Request con Referencia al Ticket]
+  [Rama Efímera y Pull Request Atómico con Closes #ID]
+         │
+         ▼
+  [Aprobación, Merge a develop y Eliminación de Rama Efímera]
 ```
 
 ### 10.3 Matriz de Responsabilidades (RACI)

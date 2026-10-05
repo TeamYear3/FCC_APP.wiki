@@ -54,26 +54,43 @@ Se establece formalmente al finalizar cada Sprint. Representa una versión compl
 
 ---
 
-## 4. Estrategia de Ramas (Git Flow Simplificado)
+## 4. Estrategia de Ramas (Git Flow Híbrido con Pull Requests Atómicos)
 
-Para mantener un historial limpio y evitar conflictos complejos, el equipo utiliza una adaptación simplificada de **Git Flow**:
+Para responder a la **restricción técnica de GitHub** (que no permite abrir más de un PR activo simultáneo hacia la misma rama base desde una misma rama de origen) y garantizar la **revisión atómica y didáctica requerida por la cátedra**, el equipo utiliza un modelo híbrido:
 
 ```
-main ─────────────────────────────────────────── (producción, solo releases)
+main ─────────────────────────────────────────────────────────── (producción, releases oficiales)
   │
-  └── develop ────────────────────────────────── (integración del equipo)
-        ├── cristian-vargas ──────────────────── (rama personal persistente)
-        ├── karina-quinteros ─────────────────── (rama personal persistente)
-        └── laura-zarate ─────────────────────── (rama personal persistente)
+  └── develop ────────────────────────────────────────────────── (integración continua del equipo)
+        │       ▲                                ▲
+        │       │ (PR atómico TK144)             │ (PR atómico TK148)
+        │   ┌───┴────────────────────────────┐ ┌─┴──────────────────────────────┐
+        │   │ feature/tk144-claims-jwt       │ │ feature/tk148-distribucion-perf│ (efímeras: se eliminan
+        │   └───▲────────────────────────────┘ └───▲────────────────────────────┘  tras merge a develop)
+        │       │                                  │
+        └── cristian-vargas ───────────────────────┴──────────── (rama personal persistente de trabajo)
 ```
 
-| Rama | Propósito | Protección |
-|---|---|---|
-| `main` | Código estable para releases oficiales de cada Sprint. | Protegida contra commits directos. Solo recibe merges desde `develop`. |
-| `develop` | Consolidación de los desarrollos del equipo. Todas las ramas personales apuntan a `develop` al integrar cambios. | Recibe Pull Requests de las ramas individuales. |
-| `cristian-vargas`, `karina-quinteros`, `laura-zarate` | Ramas personales persistentes donde cada integrante sube sus avances diarios. | Sin protección especial; cada desarrollador gestiona la suya. |
+| Rama | Propósito | Tipo y Ciclo de Vida | Protección |
+|---|---|---|---|
+| `main` | Código estable para releases oficiales de cada Sprint. | Persistente. | Protegida contra commits directos. Solo recibe merges desde `develop`. |
+| `develop` | Consolidación e integración continua de todo el equipo. | Persistente. | Protegida. Solo recibe cambios mediante Pull Requests aprobados. |
+| `cristian-vargas`, `karina-quinteros`, `laura-zarate` | Ramas personales de desarrollo continuo y progreso diario. | Persistente por desarrollador. | Sin protección; cada desarrollador gestiona su rama de trabajo. |
+| `feature/tk<ID>-<slug>` o `fix/tk<ID>-<slug>` | Aislamiento puntual de tickets individuales para apertura de PRs atómicos. | **Efímera / Temporal**: se crea para el PR y **se elimina obligatoriamente tras el merge exitoso**. | Protegida por compuerta de revisión (requiere aprobación). |
 
-**Justificación:** Esta estructura es óptima para un equipo de 3 integrantes en un entorno académico, ya que reduce la sobrecarga de crear y borrar decenas de ramas de características (feature branches) y garantiza que el historial de Git refleje el trabajo progresivo y continuo de cada estudiante directamente en su rama asignada.
+### 4.1 Justificación Técnica y Académica
+
+1. **Restricción de GitHub:** GitHub imposibilita abrir múltiples PRs concurrentes desde una misma rama personal hacia `develop`. La única vía técnica que permite enviar varios tickets a revisión simultánea es originar cada PR desde una rama temporal independiente.
+2. **Atomicidad y Trazabilidad Académica:** La cátedra evalúa la secuencia de trabajo y el cumplimiento de criterios de aceptación ticket por ticket. Agrupar múltiples tickets en una sola PR monolítica impide calificar el progreso individual y mezcla dominios de código no relacionados.
+3. **Prevención de Bloqueos en Cadena:** Si un ticket presenta observaciones durante la revisión, el aislamiento atómico permite mergear los demás tickets aprobados sin demorar todo el sprint.
+
+### 4.2 Ciclo de Vida de una Rama Efímera
+1. **Desarrollo:** El integrante avanza en su rama personal (`<nombre-apellido>`).
+2. **Creación:** Al finalizar el ticket y pasar tests locales, se crea la rama temporal (`git checkout -b feature/tk<ID>-<slug>`).
+3. **Publicación y PR:** Se sube la rama y se abre el Pull Request atómico apuntando a `develop` vinculando `Closes #ID`.
+4. **Revisión por Pares:** Un compañero audita el código y las pruebas.
+5. **Merge y Eliminación:** Una vez aprobado el PR y fusionado en `develop`, **se borra inmediatamente la rama temporal** en GitHub y en el repositorio local.
+6. **Sincronización:** Cada desarrollador actualiza su rama personal con `develop` (`git fetch origin && git merge origin/develop`).
 
 ---
 
@@ -100,20 +117,22 @@ El formato obligatorio es:
 
 ### 5.2 Nomenclatura de Ramas
 
-- **Ramas personales:** `nombre-apellido` (minúsculas, separadas por guión).
+- **Ramas personales persistentes:** `nombre-apellido` (ej. `cristian-vargas`, `karina-quinteros`, `laura-zarate`).
+- **Ramas temporales para Pull Requests atómicos:**
+  - Nuevas funcionalidades: `feature/tk<ID>-<descripcion-corta>` (ej. `feature/tk153-integracion-ot-turno`).
+  - Corrección de bugs: `fix/tk<ID>-<descripcion-corta>` (ej. `fix/tk187-fechas-locales-facturacion`).
+  - Refactorizaciones o infraestructura: `refactor/tk<ID>-<descripcion-corta>` o `chore/tk<ID>-<descripcion-corta>`.
 - **Ramas principales:** `main` y `develop`.
 
 ### 5.3 Proceso de Pull Request y Revisión de Código
 
-1. **Pruebas locales:** El desarrollador ejecuta `python manage.py test` y verifica que no existan errores.
-2. **Creación de la PR:** Se abre la PR detallando el ID de la tarea del Kanban (`Closes #ID`).
-3. **Revisión por pares:** Al menos otro integrante debe revisar la PR. El autor no puede aprobar su propia PR.
-4. **Sin aprobación prematura:** Si la PR contiene conflictos de merge o pruebas fallidas, se marca con "Request Changes" y el autor resuelve en su rama local.
-5. **Definition of Done (DoD):** Para realizar el merge, se debe cumplir:
-   - Código libre de advertencias y formateado adecuadamente.
-   - Pruebas unitarias correspondientes creadas y aprobadas.
-   - Criterios de aceptación de la historia de usuario validados.
-   - Sin variables de entorno ni credenciales sensibles en el código.
+1. **Principio de Atomicidad:** Todo Pull Request debe corresponder a un único ticket del Kanban (o un conjunto indivisible de máximo 2 tickets con co-dependencia técnica directa). Quedan prohibidos los PRs monolíticos multitema.
+2. **Pruebas locales y compilación limpia:** Antes de emitir el PR, verificar que la suite de pruebas del backend pase al 100% y que `ng build` en frontend compile sin errores.
+3. **Creación de la PR:** Emitir el PR desde la rama temporal atómica hacia `develop`, vinculando la directiva de cierre (`Closes #ID`) y redactando el cuerpo en primera persona sin viñetas.
+4. **Revisión por pares:** Al menos otro integrante debe auditar y aprobar el PR. El autor no puede auto-aprobarse.
+5. **Cero Aprobación Prematura:** Si existen conflictos de merge o fallas en tests, se marca "Request Changes". La aprobación (`APPROVE`) se otorga únicamente con el código limpio y listo para mergear.
+6. **Eliminación post-merge:** Tras la fusión exitosa en `develop`, se debe ejecutar la eliminación de la rama temporal remota y local.
+
 
 ---
 

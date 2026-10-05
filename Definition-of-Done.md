@@ -93,8 +93,8 @@ Este documento establece las condiciones técnicas, operativas y de proceso que 
 
 ### 🔀 4. Flujo Git & Reglas de Integración (FCC_APP)
 - [ ] **Commits Atómicos:** Los cambios en el repositorio están empaquetados en commits atómicos e independientes según su responsabilidad (ej. desarrollo de funcionalidad/feature vs. arreglos estéticos/UI o refactors).
-- [ ] **Push Exclusivo a Rama Personal:** Todos los comandos `git push` se realizan únicamente sobre la rama personal del desarrollador (`laura-zarate`), sin realizar push directo a `develop` o `main`.
-- [ ] **Integración vía Pull Request:** La integración hacia la rama `develop` se realiza exclusivamente mediante la apertura, revisión y aprobación de un Pull Request (PR) en GitHub.
+- [ ] **Ramas Efímeras para Pull Requests Atómicos:** El desarrollo continuo se realiza en la rama personal del desarrollador, pero cada ticket a integrar hacia `develop` se somete a revisión mediante un Pull Request atómico e independiente desde una rama temporal dedicada (`feature/tk<ID>-<slug>` o `fix/tk<ID>-<slug>`), prohibiendo PRs multitema.
+- [ ] **Integración Exclusiva por PR y Limpieza Post-Merge:** La integración hacia `develop` se efectúa exclusivamente mediante PR aprobado sin conflictos. Una vez fusionado en `develop`, la rama efímera se elimina de inmediato en GitHub y en local, procediendo a sincronizar la rama personal con `develop`.
 - [ ] **Revisión Previa de Borradores:** Todo borrador de comentario, descripción de PR o mensaje externo en GitHub fue mostrado y aprobado explícitamente en el chat antes de ser enviado o publicado.
 
 ---
