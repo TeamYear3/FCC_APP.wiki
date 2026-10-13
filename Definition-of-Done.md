@@ -107,3 +107,98 @@ Este documento establece las condiciones técnicas, operativas y de proceso que 
 
 > [!NOTE]
 > Esta Definition of Done aplica a todas las tarjetas del Sprint 3 (**TK073 al TK127**) como garantía de calidad y estándar de entrega técnica para el proyecto FCC_APP.
+
+
+
+
+***
+---
+
+# 🚀 Definition of Done (DoD) — Sprint 4
+
+**Alcance de Tickets:** TK131 al TK242  
+**Hito:** Sprint 4 — Robustecimiento, Rendimiento, Accesibilidad Universal (WCAG 2.2 AA) & Automatización QA
+
+---
+
+## 🎯 Criterios de Aceptación y Calidad de la Entrega
+
+Este documento establece las condiciones técnicas, funcionales, operativas y de proceso que **DEBEN cumplirse al 100%** para dar por completada cualquier tarjeta, funcionalidad, corrección o automatización desarrollada durante el Sprint 4.
+
+---
+
+### 💻 1. Calidad de Código & Interfaz Frontend (Angular 20/21 & UI/UX)
+- [ ] **Sintaxis Exclusiva de Angular Control Flow:** La totalidad de las vistas y componentes implementan la sintaxis nativa de Angular 20/21 (`@if`, `@else`, `@for (track ...)`, `@switch`, `@case`, `@default`, `@empty`). Queda prohibido el uso de directivas estructurales antiguas (`*ngIf`, `*ngFor`).
+- [ ] **Alineación con Figma & Design System:** Se respeta la paleta cromática (`#0B0B0B`, `#1E1E1E`, `#FFCC00`), diseño de tarjetas modulares con ícono a la izquierda, tipografía oficial y eliminación de elementos visuales redundantes o engañosos.
+- [ ] **Estandarización de Formularios y Manejo de Errores:** Los formularios utilizan componentes reutilizables de error (`app-field-error`) mostrados junto a cada campo inválido, inputs con controles de visualización de contraseñas y sanitización de campos opcionales (evitando envío de cadenas vacías a la API).
+- [ ] **Compilación Limpia:** Compilación exitosa en modo producción (`ng build --configuration production`) con cero errores de tipado TypeScript y cero advertencias de bundle no gestionadas.
+
+---
+
+### ♿ 2. Accesibilidad Universal (Normas WCAG 2.2 Nivel AA)
+- [ ] **Contraste de Color:** Todos los textos y elementos interactivos cumplen con la relación de contraste mínima de **4.5:1** para texto normal y **3:1** para texto grande y componentes visuales/badges de estado del taller.
+- [ ] **Navegación por Teclado & Foco Visible:** La interfaz es 100% operable mediante teclado (`Tab`, `Shift+Tab`, `Enter`, `Escape`, flechas) con indicador de foco claramente perceptible.
+- [ ] **Semántica & Atributos ARIA:** Los mensajes de validación están vinculados al campo correspondiente mediante `aria-describedby` y `aria-invalid`, y los cambios dinámicos son notificados mediante regiones `aria-live`.
+- [ ] **Título de Página Reactivo:** El servicio `Title` de Angular actualiza dinámicamente el título del navegador al navegar entre rutas (`FCC App - <Sección>`), permitiendo orientación inmediata al usuario y tecnologías de asistencia.
+- [ ] **Diseño Responsivo y Reflow a 320px:** La interfaz permite zoom del 400% y navegación en pantallas de 320px sin pérdida de información, desbordamiento horizontal ni botones encimados, manteniendo áreas táctiles mínimas de 48px de alto.
+- [ ] **Compatibilidad con Lectores de Pantalla:** Verificación del recorrido de los flujos principales mediante NVDA / lectores de pantalla con etiquetado claro de controles y botones.
+
+---
+
+### ⚙️ 3. Backend, Resiliencia, Seguridad & Persistencia (Django & PostgreSQL)
+- [ ] **Respuestas y Excepciones Uniformes:** Todas las excepciones no controladas y errores de integridad son capturados por el manejador global devolviendo respuestas estructuradas en formato JSON con códigos HTTP adecuados (eliminación total de respuestas HTML 500).
+- [ ] **Trazabilidad & Correlación Distribuida (`X-Request-ID`):** La API recibe, propaga e incluye el header `X-Request-ID` en logs de auditoría y en la respuesta HTTP, permitiendo la correlación unívoca de incidentes reportados desde el frontend.
+- [ ] **Manejo de Concurrencia e Integridad Transaccional:** Generación de correlativos (como `numero_ot`) protegida contra condiciones de carrera mediante transacciones atómicas con bloqueo pesimista (`select_for_update`).
+- [ ] **Gestión Robusta de Sesiones & Tokens JWT:** Rotación segura de Refresh Tokens con protección contra condiciones de carrera en renovaciones paralelas, y claims de usuario completos (nombre, apellido, roles) en el payload.
+- [ ] **Normalización e Índices en Base de Datos:** Campos únicos opcionales normalizados como `null` en lugar de cadena vacía, y creación de índices PostgreSQL en campos de consulta y ordenamiento frecuente (estados, fechas de ingreso).
+- [ ] **Desacople de Flujos Operativos:** La orden de trabajo permite su ingreso sin dependencia obligatoria de un turno previo, centralizando el registro de fechas en la zona horaria de Argentina (`America/Argentina/Buenos_Aires`).
+
+---
+
+### 🚀 4. Rendimiento & Estrategia de Carga
+- [ ] **Carga Diferida con `@defer`:** Formularios pesados, modales secundarios y componentes complejos implementan bloques `@defer (on viewport/idle)` para reducir el tamaño del bundle principal.
+- [ ] **Librerías de Alto Costo Diferidas:** Dependencias externas pesadas (como FullCalendar y sus plugins) se cargan bajo demanda únicamente al acceder al módulo de agenda.
+- [ ] **Virtual Scrolling:** Listados con potencial crecimiento masivo de registros (directorio de clientes) implementan virtual scrolling para evitar la degradación del DOM.
+- [ ] **Estrategia de Caché:** Implementación de caché HTTP en frontend para catálogos y consultas de baja variabilidad, complementada con soporte de caché Django en backend para consultas de solo lectura.
+
+---
+
+### 🧪 5. Pirámide de Automatización de Testing & QA
+- [ ] **Pruebas Automatizadas Backend (DRF):**
+  - Implementación bajo patrón AAA (Arrange-Act-Assert) y resolución dinámica de endpoints con `reverse()`.
+  - Validación de casos felices (200/201), validación de errores de serializer por campo (400), pruebas de seguridad por rol (401 anónimo, 403 no autorizado) y validación de verbos no permitidos (405).
+  - Ejecución sobre base de datos PostgreSQL de test aislada y reporte de cobertura generado con `coverage.py`.
+- [ ] **Automatización de API con Postman & Newman:**
+  - Colección Postman v2.1 organizada en carpetas por recurso con entornos parametrizados (`{{baseUrl}}`) sin credenciales fijas.
+  - Flujo CRUD encadenado con extracción dinámica de variables de entorno (IDs).
+  - Automatización por línea de comandos mediante Newman con generación de reportes HTML (`htmlextra`) y JUnit XML.
+- [ ] **Pruebas End-to-End (E2E) con Playwright:**
+  - Arquitectura basada en Page Object Model (POM) con selectores estándar y accesibles (`get_by_role`, `data-testid`).
+  - Cobertura de flujos críticos de negocio: autenticación, gestión de clientes/vehículos y flujo operativo de taller.
+  - Generación de capturas de pantalla y trazas automáticas ante fallos para diagnóstico ágil.
+- [ ] **Auditoría Automatizada de Accesibilidad (axe-core):**
+  - Integración de `@axe-core/playwright` en los flujos principales con **cero violaciones de impacto Crítico y Serio**.
+
+---
+
+### 🔀 6. Flujo Git, Ciclo de Ramas & Gobernanza (FCC_APP)
+- [ ] **Commits Atómicos por Responsabilidad:** Los cambios se empaquetan en commits independientes según su naturaleza (funcionalidad, UI/UX, accesibilidad, testing, documentación).
+- [ ] **Ramas Efímeras por Ticket:** Cada tarjeta se desarrolla en una rama temporal dedicada (`feature/tk<ID>-<slug>` o `fix/tk<ID>-<slug>`) derivada de la rama personal `laura-zarate`. Quedan prohibidos los PRs monolíticos o multitema.
+- [ ] **Pull Request Atómico & Cierre Formal:** El PR se abre hacia `develop` vinculando la directiva de cierre (`Closes #ID`) con descripción clara.
+- [ ] **Prohibición de Auto-Merge:** El PR permanece en estado `OPEN` hasta su revisión por pares por el equipo.
+- [ ] **Limpieza Post-Merge & Sincronización:** Tras el merge oficial en `develop`, se eliminan las ramas efímeras y se sincroniza la rama personal `laura-zarate`.
+- [ ] **Revisión Previa de Borradores:** Todo texto, comentario o actualización externa en GitHub se muestra previamente en el chat para aprobación del usuario.
+
+---
+
+### 📚 7. Documentación Técnica & Tablero Kanban
+- [ ] **Plan Maestro de Pruebas (IEEE 829):** Documento formal de pruebas actualizado a la versión correspondiente reflejando las nuevas suites automatizadas y criterios de accesibilidad.
+- [ ] **Página de Testing en la Wiki:** Actualización de `Testing.md` con la pirámide de pruebas del sistema, comandos de ejecución (DRF, Newman, Playwright) y lineamientos de accesibilidad.
+- [ ] **Matriz de Trazabilidad:** Sincronización y correspondencia 1:1 entre Requisitos, Historias de Usuario, Casos de Prueba y Tickets en Kanban.
+- [ ] **Tablero Kanban:** Tarjetas de tickets actualizadas en sus columnas correspondientes y asociadas al Milestone **SPRINT 4**.
+
+---
+
+> [!NOTE]
+> Esta Definition of Done aplica a todas las tarjetas del Sprint 4 (**TK131 al TK242**) como estándar inquebrantable de calidad, robustez técnica y accesibilidad para el proyecto FCC_APP.
+
