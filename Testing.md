@@ -64,6 +64,27 @@ La estrategia del equipo respeta la estructura de la pirámide de pruebas para m
 | **4. Accesibilidad** | axe-core + Lighthouse + NVDA | `e2e/tests/accessibility.spec.ts` | WCAG 2.2 AA | **0 violaciones graves**, Lighthouse > 90 y NVDA auditado |
 
 ---
+---
+
+## 📑 Informes Técnicos y Auditorías de Calidad (Evidencias de Sprint 4)
+
+Todos los resultados de las suites y auditorías de calidad se encuentran archivados y documentados en el repositorio:
+
+| Área de Calidad | Informe / Artefacto Técnico | Herramienta | Resultado / Métrica Clave | Enlace al Archivo |
+|---|---|:---:|:---:|:---:|
+| **Accesibilidad Automatizada** | Informe WCAG 2.2 AA (`ACC-01`) | `axe-core` + Playwright | **0 violaciones graves / críticas** (5/5 suites pasando) | [Ver Informe](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/reporte_accesibilidad_wcag.md) |
+| **Accesibilidad Visual** | Evidencias Lighthouse (`ACC-02`) | Google Lighthouse | 4 vistas clave auditadas con capturas de pantalla | [Ver Informe](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/evidencias_accesibilidad/reporte_lighthouse_accesibilidad.md) |
+| **Accesibilidad Perceptual** | Auditoría con Lector de Pantalla | Lector NVDA | Validación de flujos de teclado y foco en modales | [Ver Auditoría](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/auditoria_lector_pantalla_nvda.md) |
+| **Diseño y Responsive** | Reporte de Contraste y Responsive | WCAG Contrast Checker | Ratios de contraste ajustados a >4.5:1 | [Ver Reporte](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/reporte_contraste_responsive.md) |
+| **Evidencias Forenses E2E** | Registro Forense de Regresiones (`AUT-E2E-07`) | Playwright Test | Captura (`.png`), Video (`.webm`) y Traza (`.zip`) | [Ver Informe Forense](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/evidencias_e2e/reporte_evidencias_e2e.md) |
+| **Cobertura de Backend** | Reporte de Cobertura Django | `Coverage.py` + `pytest` | **86%+ de cobertura** en modelos, serializadores y RBAC | [Ver Cobertura](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/reporte_cobertura_backend.md) |
+| **Rendimiento y BD** | Línea Base de Rendimiento y Queries | Django Silk + Profiler | Eliminación de consultas N+1 e índices optimizados | [Ver Línea Base](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/LINEA_BASE_RENDIMIENTO.md) |
+
+> [!NOTE]
+> Las capturas visuales, videos de ejecución continua de pruebas y trazas interactivas de Playwright se encuentran preservadas en los directorios [`docs/evidencias_accesibilidad/`](https://github.com/TeamYear3/FCC_APP/tree/develop/docs/evidencias_accesibilidad) y [`docs/evidencias_e2e/`](https://github.com/TeamYear3/FCC_APP/tree/develop/docs/evidencias_e2e).
+--
+
+
 
 ## 🚀 Cómo Ejecutar las Pruebas Localmente
 
