@@ -32,7 +32,7 @@ Matriz completa de ejecución estructurada según la plantilla oficial de la cá
 
 Catálogo consolidado de **80 bugs gestionados y resueltos** en el tablero Kanban a lo largo de los sprints. Cada defecto incluye ticket TK, severidad, módulo, caso de prueba que lo detectó, PR de solución y validación en verde.
 
-- 📁 **Ruta en repositorio:** [docs/REGISTRO_MAESTRO_BUGS_KANBAN.md](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/REGISTRO_MAESTRO_BUGS_KANBAN.md)
+- 📁 **Ruta en repositorio:** [Registro de Bugs](https://github.com/TeamYear3/FCC_APP/wiki/Registro-Maestro-de-Defectos)
 - 🔗 **[Ver Tablero Kanban de GitHub Projects](https://github.com/orgs/TeamYear3/projects/2)**
 
 ---
