@@ -24,7 +24,6 @@ Documento formal elaborado bajo los estándares **IEEE 829** e **ISO/IEC/IEEE 29
 Matriz completa de ejecución estructurada según la plantilla oficial de la cátedra. Incluye dashboard ejecutivo con KPIs, casos atómicos corregidos (con resolución de atomicidad en `TEST-CRUD-003-A..D` y datos reproducibles en `TEST-DB-001`), nuevo **Módulo 6 de Accesibilidad (WCAG 2.2 AA)**, registro histórico de fallas iniciales y las cuatro columnas de automatización: tipo de testing, capa de pirámide, automatizable e ID en repositorio.
 
 - 🔗 **[Abrir Planilla de Casos de Prueba (.xlsx en Google Drive)](https://docs.google.com/spreadsheets/d/1G1sieunqL3PWvMLJGpKuVqlDWKt7nbDPNPHlztjlB_g/edit?gid=1516008392#gid=1516008392)**
-- 📁 **Ruta en repositorio:** [docs/PLANILLA_TEST_CASES_SPRINT4.md](https://github.com/TeamYear3/FCC_APP/blob/develop/docs/PLANILLA_TEST_CASES_SPRINT4.md)
 - 🔗 **[Evidencias de Casos de Prueba y Capturas](https://drive.google.com/drive/folders/1_pmL-S4rYMZL6he16oHeD-hjoYk3IXKQ?usp=drive_link)**
 
 ---
