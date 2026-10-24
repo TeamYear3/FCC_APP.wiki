@@ -28,9 +28,9 @@ Matriz completa de ejecución estructurada según la plantilla oficial de la cá
 
 ---
 
-### 3. 🐛 Registro Maestro de Defectos (80 Bugs del Tablero Kanban)
+### 3. 🐛 Registro Maestro de Defectos (83 Bugs del Tablero Kanban)
 
-Catálogo consolidado de **80 bugs gestionados y resueltos** en el tablero Kanban a lo largo de los sprints. Cada defecto incluye ticket TK, severidad, módulo, caso de prueba que lo detectó, PR de solución y validación en verde.
+Catálogo consolidado de **83 bugs gestionados y resueltos** en el tablero Kanban a lo largo de los sprints.
 
 - 📁 **Ruta en repositorio:** [Registro de Bugs](https://github.com/TeamYear3/FCC_APP/wiki/Registro-Maestro-de-Defectos)
 - 🔗 **[Ver Tablero Kanban de GitHub Projects](https://github.com/orgs/TeamYear3/projects/2)**
@@ -173,14 +173,16 @@ La siguiente matriz vincula las historias de usuario con sus criterios de acepta
 | **HU-03: Google Sign-In** | Login social con validación de `id_token` e ingreso seguro a la SPA. | `TEST-LOG-002` | `e2e/tests/auth.spec.ts::GoogleOAuth` | PASS ✅ | BUG-196 (TK135), BUG-197 (TK136) |
 | **HU-04: Control de Roles (RBAC)** | `RoleGuard` redirige a clientes que intentan ingresar a `/admin` (403). | `TEST-LOG-004` | `backend/usuarios/tests.py::TC-AUTH-06`<br>`e2e/tests/auth.spec.ts::AuthGuard` | PASS ✅ | BUG-220 (TK197) |
 | **HU-05: Cierre de Sesión Seguro** | Invalida y registra el refresh token en Blacklist para impedir su reutilización. | `TEST-LOG-005` | `backend/usuarios/tests.py::TC-AUTH-04` | PASS ✅ | BUG-194 (TK133), BUG-195 (TK134) |
-| **HU-06: Gestión de Clientes** | Alta con sanitización de CUIT (201), edición reactiva e integridad referencial `models.PROTECT`. | `TEST-CRUD-001`, `TEST-CRUD-004`, `TEST-BD-003` | `backend/clientes/tests.py::ClientesTests`<br>`e2e/tests/crud-clientes.spec.ts::TEST-CRUD-001` | PASS ✅ | BUG-01 (TK114), BUG-216 (TK181), BUG-204 (TK149) |
+| **HU-06: Gestión de Clientes** | Alta con sanitización de CUIT (201), edición reactiva e integridad referencial `models.PROTECT`. | `TEST-CRUD-001`, `TEST-CRUD-004`, `TEST-BD-003`, `TEST-CRUD-014` | `backend/clientes/tests.py::ClientesTests`<br>`e2e/tests/crud-clientes.spec.ts::TEST-CRUD-001`<br>`frontend/src/app/features/clientes/clientes.component.spec.ts::TEST-CRUD-014` | PASS ✅ | BUG-01 (TK114), BUG-216 (TK181), BUG-204 (TK149), BUG-415 (TK243) |
 | **HU-07: Gestión de Vehículos** | Patente Mercosur/tradicional, kilometraje no decreciente y borrado lógico (*soft-delete*). | `TEST-CRUD-002`, `TEST-CRUD-005`, `TEST-BD-001` | `backend/vehiculos/tests.py::VehiculosTests`<br>`tests/api/fcc_api_collection.json::POST Vehiculo Invalido` | PASS ✅ | BUG-217 (TK161), BUG-218 (TK162), BUG-219 (TK182) |
-| **HU-08: Gestión de Órdenes y Kanban** | Máquina de estados atómica, recálculo de IVA en presupuestos, persistencia y WebSockets. | `TEST-CRUD-003-A..D`, `TEST-BD-002`, `TEST-BD-005` | `backend/ordenes/tests.py::test_transicion_estados_valida`<br>`backend/ordenes/tests.py::test_calculo_presupuesto_con_items` | PASS ✅ | BUG-02 (TK115), BUG-232 (TK199), BUG-226 (TK160), BUG-227 (TK183) |
+| **HU-08: Gestión de Órdenes y Kanban** | Máquina de estados atómica, recálculo de IVA en presupuestos, persistencia y WebSockets. | `TEST-CRUD-003-A..D`, `TEST-BD-002`, `TEST-BD-005`, `TEST-CRUD-015` | `backend/ordenes/tests.py::test_transicion_estados_valida`<br>`backend/ordenes/tests.py::test_calculo_presupuesto_con_items`<br>`frontend/src/app/features/ordenes/orden-estado-modal/orden-estado-modal.component.spec.ts::TEST-CRUD-015` | PASS ✅ | BUG-02 (TK115), BUG-232 (TK199), BUG-226 (TK160), BUG-227 (TK183), BUG-417 (TK244) |
 | **HU-09: Portal Cliente y Aprobación** | Visualización de avance y aprobación digital de presupuesto, cambiando la OT a APROBADO. | `TEST-PRO-004` | `e2e/tests/flujo-taller.spec.ts::AprobacionCliente` | PASS ✅ | BUG-222 (TK152), BUG-221 (TK151) |
 | **HU-10: Inspección Fotográfica** | Carga de fotografías de averías vinculadas a Cloudinary y al expediente de OT. | `TEST-PRO-002` | `backend/diagnosticos/tests.py`<br>`backend/ordenes/tests.py` | PASS ✅ | BUG-231 (TK198), BUG-170 (TK123) |
 | **HU-11: Facturación Fiscal ARCA** | Facturación con CAE mock determinista (`74321890123456`), discriminación de IVA y PDF. | `TEST-PRO-003` | `backend/facturacion/tests.py::test_emitir_factura_con_cae_mock`<br>`tests/api/fcc_api_collection.json::POST Factura` | PASS ✅ | BUG-241 (TK190), BUG-242 (TK191), BUG-243 (TK200), BUG-238 (TK156) |
 | **HU-12: Agendamiento de Turnos** | Reserva en calendario, restricción de domingos/inhábiles y control de sobrecupo en boxes. | `TEST-PRO-001`, `TEST-PRO-005` | `backend/turnos/tests.py::test_rechazo_turno_sobrecupo`<br>`e2e/tests/flujo-taller.spec.ts::AgendamientoTurnos` | PASS ✅ | BUG-03 (TK116), BUG-234 (TK153), BUG-237 (TK196) |
 | **RNF-01: Accesibilidad Web (WCAG 2.2 AA)** | Navegación por teclado, contraste > 4.5:1, etiquetas y alertas en formularios y títulos dinámicos. | `TEST-ACC-001` a `TEST-ACC-005` | `e2e/tests/accessibility.spec.ts`<br>`e2e/tests/keyboard-navigation.spec.ts` | PASS ✅ | BUG-298 (ACC-BUG-01 / TK237), BUG-299 (ACC-BUG-02 / TK238), BUG-300 (ACC-BUG-03 / TK239) |
+| **RNF-02: Infraestructura y Despliegue (Docker Compose)** | Despliegue desatendido en un solo comando (`docker compose up --build -d`), espera activa de salud en PostgreSQL (`pg_isready`) y auto-migración del backend. | `TEST-NF-016` | `docker-compose.yml::postgres_healthcheck`<br>`backend/Dockerfile::auto_migrate` | PASS ✅ | BUG-418 (TK245) |
+
 
 ---
 
