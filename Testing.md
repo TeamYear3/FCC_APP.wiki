@@ -86,58 +86,143 @@ Todos los resultados de las suites y auditorías de calidad se encuentran archiv
 
 
 
-## 🚀 Cómo Ejecutar las Pruebas Localmente
 
-### 1. Tests del Backend (DRF + PostgreSQL)
+# 🚀 Cómo Ejecutar las Pruebas Localmente
 
-```bash
-# Activar el entorno virtual del backend
-cd backend
-source .venv/bin/activate  # En Windows: .venv\Scripts\activate
-
-# Ejecución estándar con reporte detallado
-python manage.py test --verbosity=2
-
-# Ejecutar pruebas con reporte de cobertura (Coverage.py)
-coverage run --source='.' manage.py test
-
-# Mostrar el reporte de cobertura en consola
-coverage report -m
-
-# Generar reporte HTML
-coverage html  # Genera htmlcov/index.html
-```
-
-### 2. Tests de API con Newman (Postman)
-
-```bash
-# Ejecutar la colección con el entorno local
-npx newman run tests/api/fcc_api_collection.json \
-  -e tests/api/entorno.local.json \
-  --reporters cli,junit,html \
-  --reporter-html-export tests/api/reports/reporte_newman.html \
-  --reporter-junit-export tests/api/reports/reporte_newman.xml
-```
-
-### 3. Tests E2E de Frontend y Accesibilidad con Playwright
-
-```bash
-# Ingresar al directorio del frontend
-cd frontend
-
-# Ejecutar todos los flujos E2E
-npx playwright test
-
-# Ejecutar pruebas específicas de accesibilidad
-npx playwright test e2e/tests/accessibility.spec.ts --project=chromium
-
-# Ver el reporte interactivo con traces y capturas
-npx playwright show-report
-```
+Para garantizar la reproducibilidad desatendida del proceso de Verificación y Validación de **FCC_APP**, la suite de pruebas automatizadas multicapa se ejecuta localmente mediante los siguientes procedimientos:
 
 ---
 
-## ♿ Informe de Accesibilidad (WCAG 2.2 — Nivel AA)
+### 📋 Prerrequisitos de Entorno y Variables
+
+Antes de iniciar la ejecución de las suites, verificar que las siguientes herramientas se encuentren instaladas y configuradas:
+
+| Herramienta | Versión Mínima | Propósito |
+| :--- | :---: | :--- |
+| **Python** | `3.12.x` / `3.13.x` | Intérprete para backend Django y runner de tests |
+| **Node.js & npm** | `22.x LTS` / `npm 10.x+` | Compilación de Angular, Playwright Test y Newman |
+| **PostgreSQL** | `16.x` | Motor de base de datos relacional transaccional |
+| **Newman CLI** | `6.x+` (`npm i -g newman newman-reporter-htmlextra`) | Runner de pruebas de API en línea de comandos |
+
+> **Variables de Entorno:** Asegurar la existencia de las variables locales copiando la plantilla base:
+> ```bash
+> # En Windows PowerShell:
+> Copy-Item .env.example .env
+> Copy-Item .env.example backend\.env
+> ```
+
+---
+
+### 1. Capa Unitaria y de Integración Backend (DRF + PostgreSQL + Coverage)
+
+Pruebas ejecutadas sobre la base de datos de test PostgreSQL dedicada (`test_fcc_app`), con rollback atómico y aislamiento hermético:
+
+```bash
+# 1. Posicionarse en la carpeta del backend
+cd backend
+
+# 2. Activar el entorno virtual de Python
+# En Windows:
+.venv\Scripts\activate
+# En Linux / macOS:
+# source .venv/bin/activate
+
+# 3. Ejecutar la suite completa de 346 métodos de prueba
+python manage.py test --settings=config.settings.test --verbosity=2
+
+# 4. Medir cobertura de código con coverage.py (umbral mínimo exigido: 80%)
+coverage run --source='.' manage.py test --settings=config.settings.test
+coverage report -m
+
+# 5. Generar reporte visual navegable en HTML (opcional)
+coverage html
+```
+
+*Los resultados de cobertura se exportan al directorio `backend/htmlcov/index.html`.*
+
+---
+
+### 2. Capa de API de Caja Negra (Postman v2.1 + Newman CLI)
+
+Verificación de contratos HTTP, cabeceras, tiempos de respuesta (< 1000 ms) y flujo CRUD encadenado (Clientes y Órdenes) con propagación dinámica de variables:
+
+> **Precondición:** El servidor de backend debe estar ejecutándose en `http://127.0.0.1:8000`.
+
+```bash
+# Desde la raíz del repositorio:
+newman run tests/api/fcc_api_collection.json \
+  -e tests/api/entorno.local.json \
+  -r cli,htmlextra,junit \
+  --reporter-htmlextra-export tests/api/reports/report_newman.html \
+  --reporter-junit-export tests/api/reports/report_newman.xml
+```
+
+* **Reporte HTML interactivo:** [`tests/api/reports/report_newman.html`](file:///c:/Users/lauza/Desktop/PROYECTOS/FCC_APP/tests/api/reports/report_newman.html)  
+* **Reporte XML para JUnit / CI:** [`tests/api/reports/report_newman.xml`](file:///c:/Users/lauza/Desktop/PROYECTOS/FCC_APP/tests/api/reports/report_newman.xml)  
+
+---
+
+### 3. Capa E2E y de Interfaz (Playwright Test + Page Object Model)
+
+Pruebas de interfaz en navegador Chromium real aplicando las 6 reglas de POM y cero esperas ciegas (`waitForTimeout`):
+
+```bash
+# 1. Posicionarse en la carpeta frontend
+cd frontend
+
+# 2. Instalar navegadores de Playwright (solo la primera vez)
+npx playwright install chromium
+
+# 3. Ejecutar todos los flujos E2E de la suite
+npx playwright test
+
+# 4. Ejecutar flujos críticos específicos
+npx playwright test e2e/tests/login-flow.spec.ts
+npx playwright test e2e/tests/clientes-crud-flow.spec.ts
+npx playwright test e2e/tests/keyboard-navigation.spec.ts
+
+# 5. Visualizar reporte interactivo de Playwright
+npx playwright show-report
+```
+
+*Las evidencias de fallo intencional (captura `.png`, video `.webm` y trace `.zip`) se archivan en `docs/evidencias_e2e/`.*
+
+---
+
+### 4. Capa de Accesibilidad Web (WCAG 2.2 Nivel AA)
+
+Auditoría automatizada y asistida en todas las pantallas principales:
+
+```bash
+cd frontend
+
+# 1. Ejecutar auditoría automatizada con axe-core
+npm run test:a11y
+
+# 2. Ejecutar validación de árbol accesible y anunciado
+npx playwright test e2e/tests/screen-reader-flow.spec.ts
+```
+
+* **Auditoría Lighthouse:** Los reportes HTML y JSON por vista se encuentran archivados en [`docs/evidencias_accesibilidad/`](file:///c:/Users/lauza/Desktop/PROYECTOS/FCC_APP/docs/evidencias_accesibilidad).  
+* **Auditoría NVDA:** El registro de sesión manual y locuciones audibles se encuentra documentado en [`docs/auditoria_lector_pantalla_nvda.md`](file:///c:/Users/lauza/Desktop/PROYECTOS/FCC_APP/docs/auditoria_lector_pantalla_nvda.md).  
+
+---
+
+### 5. Control de Cambios y Fechas de Evidencias (Sprint 4)
+
+| Fecha | Hito / Procedimiento | Justificación Técnica de Trazabilidad |
+| :---: | :--- | :--- |
+| **16/10/2026** | **Cierre Formal Sprint 4** | Ejecución inicial y congelamiento de casos de prueba manuales de los Módulos 1 al 6 en la planilla de cálculo del proyecto. |
+| **23/10/2026** | **Certificación de Evidencias API y E2E** | Desbloqueo de `.gitignore` para archivar los reportes oficiales generados por Newman (`report_newman.html` y `.xml`) y exportación del arnés visual de Playwright. |
+| **24/10/2026** | **Auditoría Lighthouse y Estabilización** | Ejecución de auditorías Lighthouse en 4 vistas críticas (score 100/100 en accesibilidad), resolución de hallazgos en grilla de clientes y formalización de citas normativas WCAG 2.2 AA. |
+
+> [!NOTE]
+> Las evidencias registradas con posterioridad a la fecha de corte formal (16 de octubre) corresponden estrictamente a la **etapa de estabilización técnica, certificación de artefactos desatendidos y resolución de observaciones del Sprint 4**, manteniendo la coherencia entre el repositorio Git y la documentación viva de calidad.
+
+---
+
+
+# ♿ Informe de Accesibilidad (WCAG 2.2 — Nivel AA)
 
 La evaluación de accesibilidad combinó escaneo automatizado mediante **axe-core** y **Google Lighthouse**, junto con una lista de verificación manual.
 
