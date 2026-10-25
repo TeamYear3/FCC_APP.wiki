@@ -82,10 +82,12 @@ Todos los resultados de las suites y auditorías de calidad se encuentran archiv
 
 > [!NOTE]
 > Las capturas visuales, videos de ejecución continua de pruebas y trazas interactivas de Playwright se encuentran preservadas en los directorios [`docs/evidencias_accesibilidad/`](https://github.com/TeamYear3/FCC_APP/tree/develop/docs/evidencias_accesibilidad) y [`docs/evidencias_e2e/`](https://github.com/TeamYear3/FCC_APP/tree/develop/docs/evidencias_e2e).
---
 
 
 
+
+
+***
 
 # 🚀 Cómo Ejecutar las Pruebas Localmente
 
