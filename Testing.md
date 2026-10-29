@@ -288,3 +288,8 @@ La siguiente matriz vincula las historias de usuario con sus criterios de acepta
 **Institución:** ISPC  
 **Cátedra:** Verificación y Validación de Programas (VyV)  
 **Sprints:** Sprint 3 — Gestión Ágil del Testing / Sprint 4 — Automatización y Accesibilidad
+
+---
+
+Poster ABP [Poster ABP](https://drive.google.com/file/d/1DJInOk003zMP-c_w_8puHA1Dhl327vCu/view?usp=drive_link)
+Proyecto ABP [Proyecto ABP](https://drive.google.com/file/d/15QPxUI59AOeUzqtRZXfLb1pP5wL0s3H7/view?usp=drive_link)
